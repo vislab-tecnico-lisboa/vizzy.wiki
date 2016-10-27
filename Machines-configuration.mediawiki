@@ -99,7 +99,7 @@ Issuing the command:
   yarp namespace
 should report
   YARP namespace: /vizzy_ns
-and yarp where should reply
+and ```yarp where``` should reply
   Looking for name server on 192.168.1.2, port number 10000
   If there is a long delay, try:
     yarp conf --clean
@@ -111,7 +111,7 @@ The 3G ASUS Wireless router act as a wireless access point. The name of the netw
   192.168.1.2	vizzy-desktop
 
 ==Running==
-Run the icub-cluster.py having as parameter the xml file for the PC you are running (e.g. deepthought). This file has to be created for the PC you want to run on. The example command as follows:
+Run icub-cluster.py having as parameter the xml file for the PC you are running (e.g. deepthought). This file has to be created for the PC you want to run on. The example command is as follows:
   icub-cluster.py vizzy-cluster-at-deepthought.xml
 
 ===Running yarpmanager===
