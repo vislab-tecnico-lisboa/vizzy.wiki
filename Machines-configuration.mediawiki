@@ -1,6 +1,6 @@
 == Installation of visualization PC ==
 
-At the computer you want to run gyarpmanager:
+On the computer where you want to run yarpmanager:
 
   Create the user vizzy
 
