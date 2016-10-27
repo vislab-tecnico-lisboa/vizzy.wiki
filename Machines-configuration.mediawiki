@@ -68,7 +68,8 @@ Hit c, then e (if needed), and change the following flags (setting all of them t
   ENABLE_icubmod_debugInterfaceClient
   ENABLE_icubmod_gazecontrollerclient
 Hit c, then g and issue
-  make -jX, where X is the number of cores
+  make -jX
+where X is the number of cores
 
 === Passwordless connections for icub-cluster script ===
 First, generate a key as follows. You only need to it once; use default choices:
