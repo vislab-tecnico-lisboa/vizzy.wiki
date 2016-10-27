@@ -99,7 +99,7 @@ Issuing the command:
   yarp namespace
 should report
   YARP namespace: /vizzy_ns
-and ```yarp where``` should reply
+and yarp where should reply
   Looking for name server on 192.168.1.2, port number 10000
   If there is a long delay, try:
     yarp conf --clean
