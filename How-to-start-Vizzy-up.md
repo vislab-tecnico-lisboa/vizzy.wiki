@@ -24,9 +24,11 @@ There are two switches next to the waist of Vizzy. The switches are labelled as 
 
 After turning on the laptop, select the Ubuntu option in the boot loader. Then, login with user vizzy and the corresponding password. In order to connect remotely to the PC (vizzy-desktop), find the wireless Access Point Vizzy_ap and connect to it. The IP addresses are:
 
- 192.168.1.1	Access Point
- 192.168.1.2	vizzy-desktop
- 192.168.1.233	vislab-PORTEGE-R930
+```
+192.168.1.1	Access Point
+192.168.1.2	vizzy-desktop
+192.168.1.233	vislab-PORTEGE-R930
+```
 
 In case something is not working, the connection to the Access Point may be the problem. 
 
@@ -37,24 +39,36 @@ The Access Point (AP, named Vizzy_ap) does not provide internet access to vizzy-
 # Running software
 
 * icub-cluster.py (at laptop), graphical interface for running yarpserver and yarprun remotely. The command to be run in a terminal is as follows:
-  icub-cluster.py vizzy-cluster-at-vislab-PORTEGE-R930.xml
+```
+icub-cluster.py vizzy-cluster-at-vislab-PORTEGE-R930.xml
+```
 Then, click on More, click on the “vizzy-desktop” checkbox and type `roscore` in the framebox. Execute the command and close the small window.
 Finally, click on the ros checkbox and run `yarpserver (Run)` and `yarp run (Run selected)` on vizzy’s laptop. Please verify that all the gray boxes have a green checkbox in them.
 
 * roslaunch (at vizzy-desktop), that starts the Segway RMP 50 driver and controller, laser, cameras in ROS, URDF spawner and other ROS modules for different demos. Our rule of thumb is to have one launcher file for each demo. Before running this, verify that the Segway is charged and on.
 If you want to __run the navigation__ that interacts with rViz markers at the seventh floor of ISR, run:
-  roslaunch vizzy_demos pedestrian_following_real.launch
+```
+roslaunch vizzy_demos pedestrian_following_real.launch
+```
 If you want to __run the same launcher, but using a different map__, just add the map_file parameter. For the above example would be:
-  roslaunch vizzy_demos pedestrian_following_real.launch  map_file:=empty.yaml
+```
+roslaunch vizzy_demos pedestrian_following_real.launch  map_file:=empty.yaml
+```
 If you want to __run the person detection and tracking only__ (the robot does not follow the person using the segway), run:
-  roslaunch vizzy_demos pedestrian_following_real.launch map_file:=empty.yaml follower:=false
+```
+roslaunch vizzy_demos pedestrian_following_real.launch map_file:=empty.yaml follower:=false
+```
 If you are going to __run only the ball tracker__, the roslaunch command is:
-  roslaunch vizzy_demos follower_and_gestures_real.launch
+```
+roslaunch vizzy_demos follower_and_gestures_real.launch
+```
 In the case above, the robot is not going to detect people and the ROS camera driver of the dragonfly cameras is not executed.
 **Important**: For any of the above demos you still need to start the motors (yarpmanager Application Vizzy_Startup_with_ROS explained in Section 7)
 
 * yarpmanager (at laptop), graphical interface for running YARP modules
-  yarpmanager --from robots/vizzy/ymanager.ini
+```
+yarpmanager --from robots/vizzy/ymanager.ini
+```
 An example of the GUI after issuing the command is in the Figure below. [[images/5 yarpmanager0.png]] You can see several folders in the Entities box. The only one you will use is the Applications one.
 After selecting the Applications folder, several Applications will show up. The current files in the vislab-PORTEGE-R930 laptop will display as follows [[images/6 yarpmanagerOne.png]]
 According to the demo, you will select some of the Applications displayed.
@@ -86,13 +100,16 @@ Note that you just need to run the modules (no connections needed)
 **Running all the modules of Ball_Tracking_and_Grasping_for_Vizzy_with_ROS_visual_@_vislab-PORTEGE-R930_both_arms**: No groups here needed. Just push the run button, wait for around 10 secs and then push the connect button. Now if you place the red ball in front of Vizzy’s left camera, the robot should aim at grasping the ball if reachable.
 
 **Running visualization in rViz**: This will help you to debug, so it is strongly recommended to run. In a terminal at the laptop, type:
-  rosrun rviz rviz
+```
+rosrun rviz rviz
+```
 Then select the visualization file (.rviz) set for the ball tracker demo.
 
 # Running ROS demos.
 
 The desired procedure is to have just one launcher that starts all the needed nodes for the demo (usually this should be done at vizzy-desktop, to avoid as much as possible sending lots of data through the wireless). Currently we have the navigation and the pedestrian follower (mentioned in Section 6.b). As mentioned in Section 7, in addition to the roslaunch demo you need to run: (i) icub-cluster and (ii) yarpmanager application Vizzy_Startup_with_ROS. Then issue the following commands in a terminal:
 
+```
   simpleClient --robot vizzy --part left_shoulder_arm
   set poss (0 0 0 0 0 0 0 0)
   quit
@@ -100,9 +117,12 @@ The desired procedure is to have just one launcher that starts all the needed no
   simpleClient --robot vizzy --part right_shoulder_arm
   set poss (0 0 0 0 0 0 0 0)
   quit
+```
 
-The above commands move the arms to a rest position for navigation. Finally, for visualization purposes, execute
-  rviz rosrun rviz rviz
+The above commands move the arms to a rest position for navigation. Finally, for visualization purposes, execute rviz:
+```
+rosrun rviz rviz
+```
 Then select the visualization file (.rviz) set for the navigation/person follower demo.
 
 # Troubleshooting
@@ -111,5 +131,4 @@ Then select the visualization file (.rviz) set for the navigation/person followe
 * Control boards firmware initialization. Run canLoader
 * Torn power/control cable
 * Vizzy-desktop does not boot up properly
-
 
