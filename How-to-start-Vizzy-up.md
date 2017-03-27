@@ -6,7 +6,7 @@
 
 * __Control/Power Boards and motors__. There is an emergency button (See picture below) that switches off the power to the motors and control boards. It is a red button in a yellow box. Push the button to interrupt the power supply. To resume the power supply, turn the button until is lifted up a little.
 
-[ insert image ]
+[[images/1 20160720_164523.jpg]]
 
 # Connections overview
 
@@ -18,7 +18,7 @@
 
 # Turning PC, Segway, control boards and motors on.
 
-There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch, which provides battery power to the pc and power boards of motor control (See picture below) [ insert image ]. The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard, which is next to the error digital display of the motherboard, at the left side of the RESET button (See picture below) [ insert image ]. The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. The segway has two buttons, a yellow button with a thunder and a green button. Push first the green button on and then the yellow one. [ insert image ] The sequence is illustrated in the above picture.
+There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch, which provides battery power to the pc and power boards of motor control (See picture below) [[images/2 20160720_164434.jpg]]. The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard, which is next to the error digital display of the motherboard, at the left side of the RESET button (See picture below) [[images/3 20160721_112156.jpg]]. The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. The segway has two buttons, a yellow button with a thunder and a green button. Push first the green button on and then the yellow one. [[images/4a 20160720_164718.jpg]] [[images/4b 20160720_164739.jpg]] [[images/4c 20160720_164750.jpg]] The sequence is illustrated in the above picture.
 
 # Laptop configuration (vislab-PORTEGE-R930).
 
@@ -55,8 +55,8 @@ In the case above, the robot is not going to detect people and the ROS camera dr
 
 * yarpmanager (at laptop), graphical interface for running YARP modules
   yarpmanager --from robots/vizzy/ymanager.ini
-An example of the GUI after issuing the command is in the Figure below. [ insert picture ] You can see several folders in the Entities box. The only one you will use is the Applications one.
-After selecting the Applications folder, several Applications will show up. The current files in the vislab-PORTEGE-R930 laptop will display as follows [ insert picture ]
+An example of the GUI after issuing the command is in the Figure below. [[images/5 yarpmanager0.png]] You can see several folders in the Entities box. The only one you will use is the Applications one.
+After selecting the Applications folder, several Applications will show up. The current files in the vislab-PORTEGE-R930 laptop will display as follows [[images/6 yarpmanagerOne.png]]
 According to the demo, you will select some of the Applications displayed.
 
 # Running the ball tracker and grasping demo (currently not working)
@@ -68,11 +68,11 @@ The ball tracking and grasping requires three yarpmanager applications:
 * Visualization in rViz.
 The applications are listed in the execution order, that must be followed.
 As the name suggests, the first one to double click with the left button of the mouse is Vizzy_Startup_with_ROS. After selecting it with the mouse, you should see the image as follows:
-[ insert picture ]
+[[images/7 yarmanager_VizzyStartUpWithRos.png]]
 You can see several modules on the right side box. The buttons on the top allow you to (from right to left): Help, kill, stop, disconnect, connect, run and refresh. If you push any of those buttons, the corresponding action will be executed on all the modules of the selected application.
-In the case of Vizzy_Startup_with_ROS, it is better not to run all the modules because of some dependencies that are not implemented yet. Thus, you have to select groups of modules with the mouse or the keyboard, then click the mouse-right-button and select the action. In the figure below [ insert picture ] you can see an example of some selected modules
+In the case of Vizzy_Startup_with_ROS, it is better not to run all the modules because of some dependencies that are not implemented yet. Thus, you have to select groups of modules with the mouse or the keyboard, then click the mouse-right-button and select the action. In the figure below [[images/8 yarpmanager_selectedApplications.png]] you can see an example of some selected modules
 **Running all modules of Vizzy_Startup_with_ROS**: The order of the groups is as follows:
-1. robotInterface. Confirm that the power button of the power/control boards is on. After execution, Vizzy should have the head pointing straight forward and the eyes gazing at a very far point (Version and vergence 0). The arms should be symmetric, having the shoulder flexion a bit up (20deg) and the elbow flexion around 40 deg. Please wait until the calibration procedure is finished (i.e. no motor is moving anymore) [ insert picture ]
+1. robotInterface. Confirm that the power button of the power/control boards is on. After execution, Vizzy should have the head pointing straight forward and the eyes gazing at a very far point (Version and vergence 0). The arms should be symmetric, having the shoulder flexion a bit up (20deg) and the elbow flexion around 40 deg. Please wait until the calibration procedure is finished (i.e. no motor is moving anymore) [[images/9a IMG_20160312_004252.jpg]] [[images/9b IMG_20160312_004311.jpg]]
 
 Pictures that show Vizzy’s pose after running successfully robotInterface
 2. yarpidl_rosmsg. Run them and wait for around 1 sec.
