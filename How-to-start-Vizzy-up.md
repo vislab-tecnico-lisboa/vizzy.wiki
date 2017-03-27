@@ -30,7 +30,9 @@ After turning on the laptop, select the Ubuntu option in the boot loader. Then, 
 
 In case something is not working, the connection to the Access Point may be the problem. 
 
-# Vizzy's PC (vizzy-desktop) network configuration. The Access Point (AP, named Vizzy_ap) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the ethernet cable next to Pedro Vicente’s desk that allows to connect to the 10.10.X.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. 
+# Vizzy's PC (vizzy-desktop) network configuration.
+
+The Access Point (AP, named Vizzy_ap) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the ethernet cable next to Pedro Vicente’s desk that allows to connect to the 10.10.X.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. 
 
 # Running software
 
