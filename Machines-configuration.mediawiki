@@ -28,7 +28,7 @@ At the folder /home/vizzy/repositories
 
   git clone https://github.com/robotology/yarp.git
   mkdir build
-  cd build
+  cd yarp/build
   ccmake ../
 
 Hit c, then e (if needed), and change the following flags (setting all of them to ON):
