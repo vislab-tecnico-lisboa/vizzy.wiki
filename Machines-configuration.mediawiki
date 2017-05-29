@@ -27,8 +27,9 @@ Then open a new terminal and create the folder /home/vizzy/repositories
 At the folder /home/vizzy/repositories
 
   git clone https://github.com/robotology/yarp.git
+  cd yarp
   mkdir build
-  cd yarp/build
+  cd build
   ccmake ../
 
 Hit c, then e (if needed), and change the following flags (setting all of them to ON):
@@ -117,3 +118,4 @@ Run icub-cluster.py having as parameter the xml file for the PC you are running 
 ===Running yarpmanager===
 Run the graphical application manager
   yarpmanager --from robots/vizzy/ymanager.ini
+ 
