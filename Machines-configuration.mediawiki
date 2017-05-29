@@ -39,17 +39,16 @@ Hit c, then e (if needed), and change the following flags (setting all of them t
   CREATE_LIB_MATH
   CREATE_OPTIONAL_CARRIERS
   ENABLE_YARPRUN_LOG
-  YARP_COMPILE_BINDINGS
 
 Hit c again and set the following flags to ON:
 
-  CREATE_PYTHON
   ENABLE_yarpcar_bayer_carrier
   ENABLE_yarpcar_mjpeg
   ENABLE_yarpcar_rossrv_carrier
   ENABLE_yarpcar_tcpros_carrier
   ENABLE_yarpcar_xmlrpc_carrier
   ENABLE_yarpmod_serial
+
   
 Hit c twice in a row, then g and issue
   make -jX
