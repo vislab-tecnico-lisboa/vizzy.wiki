@@ -73,6 +73,11 @@ An example of the GUI after issuing the command is in the Figure below. [[images
 After selecting the Applications folder, several Applications will show up. The current files in the vislab-PORTEGE-R930 laptop will display as follows [[images/6 yarpmanagerOne.png]]
 According to the demo, you will select some of the Applications displayed.
 
+* yarpmotorgui (at vizzy-desktop), graphical interface for controlling the torso, head and arm motors
+```
+yarpmotorgui --robot vizzy --context vizzyRobotMotorGui --from vizzy_robot_motor_gui.ini
+```
+
 # Running the ball tracker and grasping demo (currently not working)
 
 The ball tracking and grasping requires three yarpmanager applications:
