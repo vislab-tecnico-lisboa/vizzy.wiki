@@ -25,16 +25,16 @@ There are two switches next to the waist of Vizzy. The switches are labelled as 
 After turning on the laptop, select the Ubuntu option in the boot loader. Then, login with user vizzy and the corresponding password. In order to connect remotely to the PC (vizzy-desktop), find the wireless Access Point Vizzy_ap and connect to it. The IP addresses are:
 
 ```
-192.168.1.1	Access Point
-192.168.1.2	vizzy-desktop
+10.168.1.1	Access Point
+10.10.1.80	vizzy-desktop
 192.168.1.233	vislab-PORTEGE-R930
 ```
 
-In case something is not working, the connection to the Access Point may be the problem. 
+In case something is not working, the connection to the Access Point may be the problem. There is also the option of connecting the laptop with Ethernet cable, which is very useful if you want to debug code and run GUI software such as yarpmmotorgui and yarplogger. To do this, just plug the Ethernet cable from the laptop to the router and select the connection “Ethernet 10.10.1.53”
 
 # Vizzy's PC (vizzy-desktop) network configuration.
 
-The Access Point (AP, named Vizzy_ap) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the ethernet cable next to Pedro Vicente’s desk that allows to connect to the 10.10.X.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. 
+The Access Point (AP, named Vizzy_5G) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the purple ethernet cable underneath the table where Vizzy usually is, and plug it to the router, which allows to connect to the 10.10.X.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. 
 
 # Running software
 
