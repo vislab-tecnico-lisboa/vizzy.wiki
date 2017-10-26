@@ -136,6 +136,6 @@ Then select the visualization file (.rviz) set for the navigation/person followe
 * Control boards firmware initialization. Run canLoader
 * Torn power/control cable
 * Vizzy-desktop does not boot up properly. There are two known problems:
-    * The battery of the motherboard is discharged and the motherboard displays an error related with NVRAM settings. Check the error on the [error code file](files/Vizzy_motherboard_error_codes.pdf "Motherboad errors PDF"). If it is an NVRAM error, change the motherboard battery and restart the computer.
+    * The battery of the motherboard is discharged and the motherboard displays an error related with NVRAM settings before shuts down. Check the error in the [error code file](files/Vizzy_motherboard_error_codes.pdf "Motherboad errors PDF"). If it is an NVRAM error, change the motherboard battery and restart the computer.
     * After rebooting the disk several times on linux, there is a regular checkdisk that needs user intervention by pushing the key "S" to skip the check. Thus, you need to plug a keyboard before booting vizzy-desktop and wait for around 1 minute and then press the "S" key.
 
