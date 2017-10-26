@@ -136,5 +136,5 @@ Then select the visualization file (.rviz) set for the navigation/person followe
 * Control boards firmware initialization. Run canLoader
 * Torn power/control cable
 * Vizzy-desktop does not boot up properly. There are two known problems:
-** The battery of the motherboard is discharged and the motherboard displays an error related with NVRAM settings. Check the error on the [error code file](files/Vizzy_motherboard_error_codes.pdf "Motherboad errors PDF")
+ * The battery of the motherboard is discharged and the motherboard displays an error related with NVRAM settings. Check the error on the [error code file](files/Vizzy_motherboard_error_codes.pdf "Motherboad errors PDF")
 
