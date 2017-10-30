@@ -42,7 +42,28 @@ At the folder /home/vizzy/repositories
     cd build
     ccmake ../
 
+Hit c, then e (if needed), and change the following flags (setting all of them to ON):
 
+    CREATE_DEVICE_LIBRARY_MODULES
+    CREATE_GUIS
+    CREATE_LIB_MATH
+    CREATE_OPTIONAL_CARRIERS
+    ENABLE_YARPRUN_LOG
+
+Hit c again and set the following flags to ON:
+
+    ENABLE_yarpcar_bayer_carrier <-- NÃO ESTAVA LÁ. SÓ O yarpcar_bayer É QUE ESTAVA!
+  ENABLE_yarpcar_mjpeg
+  ENABLE_yarpcar_rossrv_carrier  <-- O MESMO QUE ACIMA
+  ENABLE_yarpcar_tcpros_carrier  <-- O MESMO QUE ACIMA
+  ENABLE_yarpcar_xmlrpc_carrier  <-- O MESMO QUE ACIMA
+  ENABLE_yarpmod_serial
+
+Hit c twice in a row, then g and issue
+
+  make -jX
+
+where X is the number of cores 
 
 
 # CFW board driver installation
