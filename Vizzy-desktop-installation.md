@@ -1,7 +1,13 @@
-# ROS installation
+# Install ROS
+
+Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 
-# Yarp installation
+# Install YARP from sources
+
+## Dependencies
+
+
 
 
 # CFW board driver installation
