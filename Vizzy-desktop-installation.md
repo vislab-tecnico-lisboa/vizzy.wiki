@@ -7,6 +7,12 @@ Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 ## Dependencies
 
+    sudo apt-get install qtbase5-dev qtdeclarative5-dev qtmultimedia5-dev \
+      qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin \
+      qtdeclarative5-qtmultimedia-plugin qtdeclarative5-controls-plugin \
+      qtdeclarative5-dialogs-plugin libqt5svg5
+
+
 
 
 
