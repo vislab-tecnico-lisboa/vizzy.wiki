@@ -12,6 +12,14 @@ Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
       qtdeclarative5-qtmultimedia-plugin qtdeclarative5-controls-plugin \
       qtdeclarative5-dialogs-plugin libqt5svg5
 
+## Clone and compile
+
+At the folder /home/vizzy/repositories
+    git clone https://github.com/robotology/yarp.git
+    cd yarp
+    mkdir build
+    cd build
+    ccmake ../
 
 
 
