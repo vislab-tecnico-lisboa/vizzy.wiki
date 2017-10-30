@@ -5,7 +5,7 @@ Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 # Install YARP from sources
 
-## Dependencies
+## Install dependencies
 
     sudo apt-get install qtbase5-dev qtdeclarative5-dev qtmultimedia5-dev \
       qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin \
