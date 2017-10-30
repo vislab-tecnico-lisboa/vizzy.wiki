@@ -27,10 +27,15 @@ Invoke the file at the /home/vizzy/.bashrc script
 
 ## Install dependencies
 
+
+
     sudo apt-get install qtbase5-dev qtdeclarative5-dev qtmultimedia5-dev \
       qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin \
       qtdeclarative5-qtmultimedia-plugin qtdeclarative5-controls-plugin \
-      qtdeclarative5-dialogs-plugin libqt5svg5
+      qtdeclarative5-dialogs-plugin libqt5svg5 libgsl0-dev
+
+
+(gsl was missing, check this for xenial: http://www.icub.org/ubuntu/dists/xenial/contrib/science/binary-amd64/Packages)
 
 ## Clone and compile
 
