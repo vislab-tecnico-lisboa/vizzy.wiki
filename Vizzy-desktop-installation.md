@@ -20,6 +20,10 @@ Create the file /home/vizzy/.bash_env with the following text
     export YARP_FORWARD_LOG_ENABLE=1
     export PATH=$PATH:$ICUB_DIR/bin:$YARP_DIR/bin
 
+Invoke the file at the /home/vizzy/.bashrc script
+
+    source ~/.bash_env
+
 
 ## Install dependencies
 
