@@ -89,7 +89,21 @@ Hit c, then g and issue
 
   make -jX
 
-where X is the number of cores 
+where X is the number of cores
+
+## Check installation
+
+    yarp-config robot --list
+
+The correct output must list vizzy in the **INSTALLED DATA:
+
+    **LOCAL USER DATA:
+    **SYSADMIN DATA:
+    **INSTALLED DATA:
+    * Directory : /home/vizzy/repositories/icub-main/build/share/iCub/robots    <- NADA DISTO APARECE...
+    default
+    vizzy
+
 
 # CFW board driver installation
     sudo apt-get install git
