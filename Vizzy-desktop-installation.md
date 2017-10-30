@@ -5,6 +5,22 @@ Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 # Install YARP from sources
 
+## Setup environment variables
+
+Create the file /home/vizzy/.bash_env with the following text
+
+    export YARP_ROOT=/home/vizzy/repositories/yarp
+    export YARP_DIR=$YARP_ROOT/build
+    export YARP_ROBOT_NAME=vizzy
+    export icub_firmware_shared_DIR=/home/vizzy/repositories/icub-firmware-shared/build
+    export ICUB_ROOT=/home/vizzy/repositories/icub-main
+    export ICUB_DIR=$ICUB_ROOT/build
+    export YARP_DATA_DIRS=$YARP_DIR/share/yarp:$ICUB_DIR/share/iCub
+    export YARP_COLORED_OUTPUT=1
+    export YARP_FORWARD_LOG_ENABLE=1
+    export PATH=$PATH:$ICUB_DIR/bin:$YARP_DIR/bin
+
+
 ## Install dependencies
 
     sudo apt-get install qtbase5-dev qtdeclarative5-dev qtmultimedia5-dev \
