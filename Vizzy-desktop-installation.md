@@ -70,6 +70,26 @@ Hit c twice in a row, then g and issue
 
 where X is the number of cores 
 
+At the folder /home/vizzy/repositories
+
+    git clone https://github.com/robotology/icub-main.git
+    cd icub-main
+    mkdir build
+    cd build
+    ccmake ../
+
+Hit c, then e (if needed), and change the following flags (setting all of them to ON):
+
+    ENABLE_icubmod_cartesiancontrollerclient
+    ENABLE_icubmod_cartesiancontrollerserver
+    ENABLE_icubmod_debugInterfaceClient (ESTE NÃO ESTÁ LÁ!)
+    ENABLE_icubmod_gazecontrollerclient
+
+Hit c, then g and issue
+
+  make -jX
+
+where X is the number of cores 
 
 # CFW board driver installation
     sudo apt-get install git
