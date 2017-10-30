@@ -15,6 +15,7 @@ Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
 ## Clone and compile
 
 At the folder /home/vizzy/repositories
+
     git clone https://github.com/robotology/yarp.git
     cd yarp
     mkdir build
