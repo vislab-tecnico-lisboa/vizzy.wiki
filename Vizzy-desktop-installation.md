@@ -104,6 +104,30 @@ The correct output must list vizzy in the **INSTALLED DATA:
     default
     vizzy
 
+BY Pedro Vicente:
+
+edit the ~/.bash_env so that it becomes like this:
+
+    export YARP_ROOT=/home/vizzy/repositories/yarp
+    export YARP_DIR=$YARP_ROOT/build
+    export YARP_ROBOT_NAME=vizzy
+    export icub_firmware_shared_DIR=/home/vizzy/repositories/icub-firmware-shared/build
+    export ICUB_ROOT=/home/vizzy/repositories/icub-main
+    export ICUB_DIR=$ICUB_ROOT/build
+    export ICUBcontrib_DIR=/home/vizzy/repositories/icub-contrib-common/build
+    export YARP_DATA_DIRS=$YARP_DIR/share/yarp:$ICUB_DIR/share/iCub:$ICUBcontrib_DIR/share/ICUBcontrib
+    export YARP_COLORED_OUTPUT=1
+    export YARP_FORWARD_LOG_ENABLE=1
+    **export PATH=$PATH:$YARP_DIR/bin:$ICUB_DIR/bin:$ICUBcontrib_DIR/bin
+
+On the repositories folder download the icub-contrib repository, compile and install:
+
+    git clone https://github.com/robotology/icub-contrib-common.git
+    
+
+    
+
+    
 
 # CFW board driver installation
     sudo apt-get install git
