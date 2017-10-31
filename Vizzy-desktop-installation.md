@@ -222,16 +222,3 @@ should report
     Looking for name server on 10.10.1.80, port number 10000
     If there is a long delay, try:
     yarp conf --clean
-
-    
-
-## Configuring and running cluster manager
-    
-    Is it needed for Vizzy??
-
-## Vizzy repository
-
-Follow the instructions from here:  https://github.com/vislab-tecnico-lisboa/vizzy
-
-
-
