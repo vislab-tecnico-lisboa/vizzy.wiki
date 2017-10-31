@@ -1,11 +1,18 @@
-# Install SSH server
+# Install base packages
 
     sudo apt-get install openssh-server openssh-client
+    sudo apt-get install git
 
 # Install ROS
 
 Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
+    
+# CFW board kernel driver installation
+
+    git clone https://github.com/robotology/cfw002.git
+    Follow the instructions in README.md
+    
 
 # Install YARP from sources
 
@@ -88,8 +95,14 @@ Hit c, then e (if needed), and change the following flags (setting all of them t
     ENABLE_icubmod_cartesiancontrollerserver
     ENABLE_icubmod_debugInterfaceClient (ESTE NÃO ESTÁ LÁ!)
     ENABLE_icubmod_gazecontrollerclient
+    ENABLE_icubmod_cfw2can
+    ENABLE_icubmod_parametricCalib
 
-Hit c, then g and issue
+Hit c, then you have to provide the location of the cfw-002 API directory with the value
+    
+    /lib/modules/4.10.0-37-generic/iCubDrivers/cfw002/LinuxDriver/API
+
+Then hit c again and g, and issue
 
   make -jX
 
@@ -197,7 +210,3 @@ Follow the instructions from here:  https://github.com/vislab-tecnico-lisboa/viz
 
 
 
-# CFW board driver installation
-    sudo apt-get install git
-
-    git clone https://github.com/robotology/cfw002.git
