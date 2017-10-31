@@ -86,9 +86,9 @@ Hit c again and set the following flags to ON:
 
 Hit c twice in a row, then g and issue
 
-    make -jX
+    make -j$(nproc)
 
-where X is the number of cores 
+where $(nproc) is automatically converted to the number of CPU cores/threads available.
 
 At the folder /home/vizzy/repositories
     git clone https://github.com/robotology/icub-firmware-shared.git
@@ -129,9 +129,7 @@ To
 
 Then hit c again and g, and issue
 
-  make -jX
-
-where X is the number of cores
+  make -j$(nproc)
 
 ## Check installation
 
