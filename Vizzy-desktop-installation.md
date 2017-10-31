@@ -19,8 +19,8 @@ Then you need to add the driver script to the /etc/rc.local:
     sudo gedit /etc/rc.local
     
 and add:
-   
-    
+       
+    <path to cfw repository>/cfw002/load_script/S20_cfw002.sh
 
 # Install YARP from sources
 
