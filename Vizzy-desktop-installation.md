@@ -164,7 +164,22 @@ you will get
     default
     vizzy
     
-    
+## Yarp namespace
+
+   yarp namespace /vizzy_ns
+
+should report
+
+    YARP namespace: /vizzy_ns
+
+and
+    yarp where
+
+should report
+
+    Looking for name server on 10.10.1.80, port number 10000
+    If there is a long delay, try:
+    yarp conf --clean
 
     
 
