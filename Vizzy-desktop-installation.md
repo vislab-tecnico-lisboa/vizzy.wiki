@@ -183,7 +183,9 @@ should report
 
     
 
+## Configuring and running cluster manager
     
+    Is it needed for Vizzy??
 
 # CFW board driver installation
     sudo apt-get install git
