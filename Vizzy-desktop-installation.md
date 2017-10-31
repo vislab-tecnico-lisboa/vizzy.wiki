@@ -133,6 +133,12 @@ edit the ~/.bash_env so that it becomes like this:
 On the repositories folder download the icub-contrib repository, compile and install:
 
     git clone https://github.com/robotology/icub-contrib-common.git
+    cd icub-contrib-common && mkdir build && cd build
+    cmake -DCMAKE_INSTALL_PREFIX=$(echo $ICUBcontrib_DIR) ..
+    make install
+
+
+    
     
 
     
