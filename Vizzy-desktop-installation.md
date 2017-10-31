@@ -14,8 +14,16 @@ Follow steps from: http://wiki.ros.org/kinetic/Installation/Ubuntu
     git clone https://github.com/robotology/cfw002.git
     Follow the instructions in README.md
     
+Then you need to add the driver script to the /etc/rc.local:
+
+    sudo gedit /etc/rc.local
+    
+and add:
+   
+    
 
 # Install YARP from sources
+
 
 ## Setup environment variables
 
