@@ -130,6 +130,10 @@ edit the ~/.bash_env so that it becomes like this:
 
 > **export PATH=$PATH:$YARP_DIR/bin:$ICUB_DIR/bin:$ICUBcontrib_DIR/bin**
 
+Don't forget to source:
+
+    source ~/.bashrc
+
 On the repositories folder download the icub-contrib repository, compile and install:
 
     git clone https://github.com/robotology/icub-contrib-common.git
