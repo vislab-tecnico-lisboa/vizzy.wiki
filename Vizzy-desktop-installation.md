@@ -90,12 +90,15 @@ Hit c twice in a row, then g and issue
 
 where $(nproc) is automatically converted to the number of CPU cores/threads available.
 
-At the folder /home/vizzy/repositories
+In the folder /home/vizzy/repositories do
+
     git clone https://github.com/robotology/icub-firmware-shared.git
     cd icub-firmware-shared
     mkdir build-vizzy-desktop && cd build-vizzy-desktop
     ccmake ../
+
 Hit c twice in a row, then g and issue
+
     make
 
     git clone https://github.com/robotology/icub-main.git
