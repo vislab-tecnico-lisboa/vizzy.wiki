@@ -47,7 +47,7 @@ Invoke the above file from the /home/vizzy/.bashrc script
 
 ## Install dependencies
 
-
+    sudo apt-get install git cmake cmake-curses-gui libeigen3-dev libace-dev libedit-dev
 
     sudo apt-get install qtbase5-dev qtdeclarative5-dev qtmultimedia5-dev \
       qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin \
