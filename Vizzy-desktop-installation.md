@@ -1,6 +1,6 @@
 # Install SSH server
 
-sudo apt-get install openssh-server openssh-client
+    sudo apt-get install openssh-server openssh-client
 
 # Install ROS
 
