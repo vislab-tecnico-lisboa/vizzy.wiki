@@ -40,7 +40,7 @@ Create the file /home/vizzy/.bash_env with the following text
     export YARP_FORWARD_LOG_ENABLE=1
     export PATH=$PATH:$ICUB_DIR/bin:$YARP_DIR/bin
 
-Invoke the file at the /home/vizzy/.bashrc script
+Invoke the above file from the /home/vizzy/.bashrc script
 
     source ~/.bash_env
 
@@ -59,7 +59,7 @@ Invoke the file at the /home/vizzy/.bashrc script
 
 ## Clone and compile
 
-At the folder /home/vizzy/repositories
+In the folder /home/vizzy/repositories
 
     git clone https://github.com/robotology/yarp.git
     cd yarp
