@@ -102,6 +102,9 @@ Hit c, then you have to provide the location of the cfw-002 API directory with t
     
     /lib/modules/4.10.0-37-generic/iCubDrivers/cfw002/LinuxDriver/API
 
+Then modify the file ~/icub-main/src/libraries/icubmod/cfw2Can/Cfw2Can.h
+    The include line ``#include "libcfw002.h"``
+
 Then hit c again and g, and issue
 
   make -jX
