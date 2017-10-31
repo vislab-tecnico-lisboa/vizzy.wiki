@@ -191,6 +191,12 @@ should report
     
     Is it needed for Vizzy??
 
+## Vizzy repository
+
+Follow the instructions from here:  https://github.com/vislab-tecnico-lisboa/vizzy
+
+
+
 # CFW board driver installation
     sudo apt-get install git
 
