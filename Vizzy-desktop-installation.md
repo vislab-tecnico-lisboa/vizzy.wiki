@@ -198,18 +198,17 @@ you will get
     default
     vizzy
     
-## Yarp namespace
+## YARP namespace
 
-   yarp namespace /vizzy_ns
+Set the namespace with this command:
 
-should report
+    yarp namespace /vizzy_ns
+
+After that, the command `yarp namespace` should report:
 
     YARP namespace: /vizzy_ns
 
-and
-    yarp where
-
-should report
+and the command `yarp where` should report:
 
     Looking for name server on 10.10.1.80, port number 10000
     If there is a long delay, try:
