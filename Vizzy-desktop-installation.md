@@ -168,14 +168,15 @@ Don't forget to source:
 
     source ~/.bashrc
 
-On the repositories folder download the icub-contrib repository, compile and install:
+In the repositories folder, download the `icub-contrib-common` repository, compile and install:
 
+    cd ~/repositories
     git clone https://github.com/robotology/icub-contrib-common.git
     cd icub-contrib-common && mkdir build && cd build
     cmake -DCMAKE_INSTALL_PREFIX=$(echo $ICUBcontrib_DIR) ..
     make install
 
-Now download the robots-configuration repository to the repositories folder, compile and install:
+Download the `robots-configuration` repository, too. Compile and install:
 
     cd ~/repositories
     git clone https://github.com/robotology/robots-configuration.git
@@ -183,12 +184,11 @@ Now download the robots-configuration repository to the repositories folder, com
     cmake ../
     make install
 
-
-Now if you issue the command:
+Now, if you issue the command
 
     yarp-config robot --list
 
-you will get
+you should get
 
     **LOCAL USER DATA:
     * Directory : /home/vizzy/.local/share/yarp/robots
