@@ -1,6 +1,7 @@
 # Install base packages
 
     sudo apt-get install openssh-server openssh-client
+    sudo apt-get install gtk2.0
     sudo apt-get install git
 
 # Install ROS
