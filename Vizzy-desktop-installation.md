@@ -82,6 +82,12 @@ Hit c twice in a row, then g and issue
 where X is the number of cores 
 
 At the folder /home/vizzy/repositories
+    git clone https://github.com/robotology/icub-firmware-shared.git
+    cd icub-firmware-shared
+    mkdir build-vizzy-desktop && cd build-vizzy-desktop
+    ccmake ../
+Hit c twice in a row, then g and issue
+    make
 
     git clone https://github.com/robotology/icub-main.git
     cd icub-main
@@ -97,12 +103,14 @@ Hit c, then e (if needed), and change the following flags (setting all of them t
     ENABLE_icubmod_gazecontrollerclient
     ENABLE_icubmod_cfw2can
     ENABLE_icubmod_parametricCalib
+    ENABLE_icubmod_sharedcan
+    ENABLE_icubmod_canmotioncontrol
 
 Hit c, then you have to provide the location of the cfw-002 API directory with the value
     
     /lib/modules/4.10.0-37-generic/iCubDrivers/cfw002/LinuxDriver/API
 
-Then modify the file ~/icub-main/src/libraries/icubmod/cfw2Can/Cfw2Can.h, changing
+Then modify the file ~/icub-main/src/libraries/icubmod/cfw2Can/Cfw2Can.h and ~/icub-main/src/libraries/icubmod/cfw2Can/Cfw2Can.cpp , changing
 
     The include line ``#include "libcfw002.h"``
 
