@@ -141,7 +141,28 @@ On the repositories folder download the icub-contrib repository, compile and ins
     cmake -DCMAKE_INSTALL_PREFIX=$(echo $ICUBcontrib_DIR) ..
     make install
 
+Now download the robots-configuration repository to the repositories folder, compile and install:
 
+    cd ~/repositories
+    git clone https://github.com/robotology/robots-configuration.git
+    mkdir build && cd build
+    cmake ../
+    make install
+
+
+Now if you issue the command:
+
+    yarp-config robot --list
+
+you will get
+
+    **LOCAL USER DATA:
+    * Directory : /home/vizzy/.local/share/yarp/robots
+    **SYSADMIN DATA:
+    **INSTALLED DATA:
+    * Directory : /home/vizzy/repositories/icub-contrib-common/build/share/ICUBcontrib/robots
+    default
+    vizzy
     
     
 
