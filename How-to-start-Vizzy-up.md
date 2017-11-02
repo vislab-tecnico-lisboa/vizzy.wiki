@@ -25,16 +25,16 @@ There are two switches next to the waist of Vizzy. The switches are labelled as 
 After turning on the laptop, select the Ubuntu option in the boot loader. Then, login with user vizzy and the corresponding password. In order to connect remotely to the PC (vizzy-desktop), find the wireless Access Point Vizzy_ap and connect to it. The IP addresses are:
 
 ```
-10.168.1.1	Access Point
+10.10.1.90	Access Point (Vizzy 5G)
 10.10.1.80	vizzy-desktop
-192.168.1.233	vislab-PORTEGE-R930
+10.10.1.53	vislab-PORTEGE-R930 (The new laptot's name is vizzy-laptop)
 ```
 
-In case something is not working, the connection to the Access Point may be the problem. There is also the option of connecting the laptop with Ethernet cable, which is very useful if you want to debug code and run GUI software such as yarpmmotorgui and yarplogger. To do this, just plug the Ethernet cable from the laptop to the router and select the connection “Ethernet 10.10.1.53”
+In case something is not working, the connection to the Access Point may be the problem. There is also the option of connecting the laptop to the Access Point with Ethernet cable, which is very useful if you want to debug code and run GUI software such as yarpmmotorgui and yarplogger. To do this, just plug the Ethernet cable from the laptop to the router and select the connection “Ethernet 10.10.1.53” (TBD on the new laptop)
 
 # Vizzy's PC (vizzy-desktop) network configuration.
 
-The Access Point (AP, named Vizzy_5G) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the purple ethernet cable underneath the table where Vizzy usually is, and plug it to the router, which allows to connect to the 10.10.X.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. 
+The Access Point (AP, named Vizzy_5G) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the purple ethernet cable underneath the table where Vizzy usually is, and plug it to the router, which allows to connect to the 10.10.1.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. 
 
 # Running software
 
@@ -93,7 +93,7 @@ In the case of Vizzy_Startup_with_ROS, it is better not to run all the modules b
 **Running all modules of Vizzy_Startup_with_ROS**: The order of the groups is as follows:
 1. robotInterface. Confirm that the power button of the power/control boards is on. After execution, Vizzy should have the head pointing straight forward and the eyes gazing at a very far point (Version and vergence 0). The arms should be symmetric, having the shoulder flexion a bit up (20deg) and the elbow flexion around 40 deg. Please wait until the calibration procedure is finished (i.e. no motor is moving anymore) [[images/9a IMG_20160312_004252.jpg]] [[images/9b IMG_20160312_004311.jpg]]
 
-Pictures that show Vizzy’s pose after running successfully robotInterface
+Pictures that show Vizzy’s pose after running successfully yarprobotinterface
 2. yarpidl_rosmsg. Run them and wait for around 1 sec.
 3. vizzyUpperBodyJoints. Run them and wait for around 2 secs.
 4. cartesian* modules. Run them and wait for around 5 secs. (This one is not necessary for the following persons demo, just for the ball tracking and grasping)
