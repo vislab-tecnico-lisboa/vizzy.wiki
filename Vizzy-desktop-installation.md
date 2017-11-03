@@ -119,6 +119,7 @@ Hit c, then e (if needed), and change the following flags (setting all of them t
     ENABLE_icubmod_sharedcan
     ENABLE_icubmod_canmotioncontrol
     ICUB_USE_icub_firmware_shared
+    ICUB_USE_IPOPT
 
 Hit c, then you have to provide the location of the cfw-002 API directory with the value
     
