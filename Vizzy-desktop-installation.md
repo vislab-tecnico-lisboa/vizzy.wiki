@@ -218,4 +218,4 @@ and the command `yarp where` should report:
 
 # Compiling vizzy_yarp_icub package
 
-After following the steps on https://github.com/vislab-tecnico-lisboa/vizzy
+After following the steps on https://github.com/vislab-tecnico-lisboa/vizzy you need to compile Vizzy's yarp code.
