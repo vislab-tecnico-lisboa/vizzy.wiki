@@ -1,6 +1,7 @@
 # Install base packages
 
     sudo apt-get install openssh-server openssh-client
+    sudo apt-get install coinor-libipopt-dev
     sudo apt-get install libgtkmm-2.4-dev
     sudo apt-get install git
 
