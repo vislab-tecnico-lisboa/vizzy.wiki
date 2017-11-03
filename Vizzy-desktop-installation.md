@@ -215,3 +215,7 @@ and the command `yarp where` should report:
     Looking for name server on 10.10.1.80, port number 10000
     If there is a long delay, try:
     yarp conf --clean
+
+# Compiling vizzy_yarp_icub package
+
+After following the steps on https://github.com/vislab-tecnico-lisboa/vizzy
