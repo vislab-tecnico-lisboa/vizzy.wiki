@@ -4,6 +4,7 @@
 
     sudo apt-get install libace-dev
     sudo apt-get install coinor-libipopt-dev
+    sudo apt-get install libace-dev
 
 On the computer where you want to run yarpmanager:
 
