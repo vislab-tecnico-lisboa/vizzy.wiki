@@ -235,7 +235,10 @@ Download and compile the segway_rmp packate to your catkin_ws/src
     git clone https://github.com/segwayrmp/segway_rmp.git
     catkin_make
 
-Create udev rules to give the necessary permissions for the segway.
+Create a new group for usb users
+
+    sudo addgroup
+    
 
 # Install the laser packages
 
