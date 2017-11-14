@@ -226,8 +226,8 @@ After following the steps on https://github.com/vislab-tecnico-lisboa/vizzy you 
 
 Global user configuration
 
-    user.email=username@users.noreply.github.com
-    user.name=VisLab Técnico Lisboa
+    git config --global user.email username@users.noreply.github.com
+    git config --global user.name "VisLab Tecnico Lisboa"
 
 Aliases for commits, are defined in the file ~/.bash_aliases
 
