@@ -222,6 +222,14 @@ and the command `yarp where` should report:
 
 After following the steps on https://github.com/vislab-tecnico-lisboa/vizzy you need to compile Vizzy's yarp code.
 
+# Installing the Segway
+
+First install the required package:
+
+    sudo apt-get install ros-kinetic-serial
+
+Install http://segwayrmp.github.io/libsegwayrmp/
+
 # Git account and alias configuration
 
 Global user configuration
