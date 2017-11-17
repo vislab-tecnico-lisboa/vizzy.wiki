@@ -235,9 +235,9 @@ Download and compile the segway_rmp packate to your catkin_ws/src
     git clone https://github.com/segwayrmp/segway_rmp.git
     catkin_make
 
-Create a new group for usb users
+Add vizzy user to the dialout group
 
-    sudo addgroup
+    sudo adduser vizzy dialout
     
 
 # Install the laser packages
