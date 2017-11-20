@@ -235,13 +235,15 @@ Download and compile the segway_rmp packate to your catkin_ws/src
     git clone https://github.com/segwayrmp/segway_rmp.git
     catkin_make
 
-Add vizzy user to the dialout group
+Add vizzy user to the dialout group (for laser and segway) and video group (for the firewire cameras)
 
     sudo adduser vizzy dialout
+    sudo adduser vizzy video
     
 
 # Install the laser packages
-
+    sudo apt-get install ros-kinetic-urg-node
+Commit [7752af0](https://github.com/vislab-tecnico-lisboa/vizzy/commit/7752af0455ddeff0fc832ba034fba5415e31439e) now runs the ```urg-node``` ROS package
 
 
 # Git account and alias configuration
