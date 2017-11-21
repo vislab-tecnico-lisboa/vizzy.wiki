@@ -165,7 +165,7 @@ export VIZZY_YARP_ICUB_DIR=$VIZZY_YARP_ICUB_ROOT/build
 <b>export YARP_DATA_DIRS=$YARP_DIR/share/yarp:$ICUB_DIR/share/iCub:$ICUBcontrib_DIR/share/ICUBcontrib:$VIZZY_YARP_ICUB_DIR/share/yarp</b>
 export YARP_COLORED_OUTPUT=1
 export YARP_FORWARD_LOG_ENABLE=1
-<b>export PATH=$PATH:$YARP_DIR/bin:$ICUB_DIR/bin:$ICUBcontrib_DIR/bin</b>
+<b>export PATH=$PATH:$YARP_DIR/bin:$ICUB_DIR/bin:$ICUBcontrib_DIR/bin:$VIZZY_YARP_ICUB_DIR/bin</b>
 </pre>
 
 Don't forget to source:
