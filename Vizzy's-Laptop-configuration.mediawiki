@@ -80,6 +80,16 @@ Hit c, then g and issue
   make -jX
 where X is the number of cores
 
+===Install icub-contrib-common from sources===
+
+In the repositories folder, download the `icub-contrib-common` repository, compile and install:
+
+    cd ~/repositories
+    git clone https://github.com/robotology/icub-contrib-common.git
+    cd icub-contrib-common && mkdir build && cd build
+    cmake -DCMAKE_INSTALL_PREFIX=$(echo $ICUBcontrib_DIR) ..
+    make install
+
 === Passwordless connections for icub-cluster script ===
 First, generate a key as follows. You only need to it once; use default choices:
  ssh-keygen -t rsa
