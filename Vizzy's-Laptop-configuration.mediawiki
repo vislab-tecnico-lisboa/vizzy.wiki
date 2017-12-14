@@ -136,4 +136,3 @@ Run icub-cluster.py having as parameter the xml file for the PC you are running 
 ===Running yarpmanager===
 Run the graphical application manager
   yarpmanager --from robots/vizzy/ymanager.ini
- 
