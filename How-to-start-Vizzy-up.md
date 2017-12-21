@@ -40,7 +40,7 @@ The Access Point (AP, named Vizzy_5G) does not provide internet access to vizzy-
 
 * icub-cluster.py (at laptop), graphical interface for running yarpserver and yarprun remotely. The command to be run in a terminal is as follows:
 ```
-icub-cluster.py vizzy-cluster-at-vislab-PORTEGE-R930.xml
+icub-cluster.py vizzy-cluster-at-vizzy-laptop.xml
 ```
 Then, click on More, click on the “vizzy-desktop” checkbox and type `roscore` in the framebox. Execute the command and close the small window.
 Finally, click on the ros checkbox and run `yarpserver (Run)` and `yarp run (Run selected)` on vizzy’s laptop. Please verify that all the gray boxes have a green checkbox in them.
