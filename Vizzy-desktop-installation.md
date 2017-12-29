@@ -257,3 +257,7 @@ Global user configuration
 Aliases for commits, are defined in the file ~/.bash_aliases
 
     git-commit-as-<github username>
+
+# Openpose
+  * Install opencv 3.2 [from sources](https://github.com/BVLC/caffe/wiki/OpenCV-3.2-Installation-Guide-on-Ubuntu-16.04) 
+  * [Compile caffe in openpose and openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation.md#installation---manual-compilation)
