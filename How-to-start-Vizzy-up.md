@@ -35,10 +35,10 @@ In case something is not working, the connection to the Access Point may be the 
 # Vizzy's PC (vizzy-desktop) network configuration.
 
 ## ISR network configuration
-The Access Point (AP, named Vizzy_5G) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the purple ethernet cable underneath the table where Vizzy usually is, and plug it to the router, which allows to connect to the 10.10.1.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. The gateway (10.10.1.254) needs to be set properly
+The Access Point (AP, named Vizzy_5G) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the purple ethernet cable underneath the table where Vizzy usually is, and plug it to the router, which allows to connect to the 10.10.1.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. The gateway (10.10.1.254) needs to be set properly.
 
-## Outside ISR network configuration
-The difference to the above connection, is just to delete the gateway from the Vizzy5G connection using the command ```sudo nm-connection-editor```
+## Outside ISR network configuration using Vodafone modem
+The difference to the above connection, is just to delete the gateway from the Vizzy5G connection using the command ```sudo nm-connection-editor```, and plug the Vodafone wifi modem to one of the USB ports. You may need to unplug and plug again the network cable on vizzy-desktop.
 
 
 # Running software
