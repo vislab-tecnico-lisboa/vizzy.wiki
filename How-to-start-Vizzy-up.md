@@ -143,4 +143,8 @@ Then select the visualization file (.rviz) set for the navigation/person followe
 * Vizzy-desktop does not boot up properly. There are two known problems:
     * The battery of the motherboard is discharged and the motherboard displays an error related with NVRAM settings before shuts down. Check the error in the [error code file](files/Vizzy_motherboard_error_codes.pdf "Motherboad errors PDF"). If it is an NVRAM error, change the motherboard battery and restart the computer.
     * After rebooting the disk several times on linux, there is a regular checkdisk that needs user intervention by pushing the key "S" to skip the check. Thus, you need to plug a keyboard before booting vizzy-desktop and wait for around 1 minute and then press the "S" key.
+* If the clocks on vizzy-desktp and a networked device (vizzy-laptop for instance) are not synchronized tf's throw an exception.
+    * Case 1. If both computers are connected to the internet, run chrony or ntpd to update the clock on both computers
+    * Case 2. If just one of the machines is on the internet, follow the instructions [here](http://wiki.ros.org/ROS/NetworkSetup#Timing_issues.2C_TF_complaining_about_extrapolation_into_the_future.3F)
+    * Case 3. If any of the computers have internet access, follow the instructions [here](http://chrony.tuxfamily.org/manual.html#Isolated-networks)
 
