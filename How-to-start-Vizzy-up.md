@@ -147,6 +147,11 @@ Then select the visualization file (.rviz) set for the navigation/person followe
     * Check the clock delay between vizzy-laptop and vizzy-desktop
       
       `ntpdate -q vizzy-desktop`
-    * Case 2. If just one of the machines is on the internet, follow the instructions [here](http://wiki.ros.org/ROS/NetworkSetup#Timing_issues.2C_TF_complaining_about_extrapolation_into_the_future.3F)
-    * Case 3. If any of the computers have internet access, follow the instructions [here](http://chrony.tuxfamily.org/manual.html#Isolated-networks)
-
+      The output should be something like `server 10.10.1.80, stratum 3, offset -0.001962, delay 0.02850`
+      If the offset is greater than 1ms, you should synchronize the clock
+    * Clock synchronization
+      `sudo service ntp stop`
+      `sudo ntpdate vizzy-desktop`
+      `sudo service ntp start`
+    * Check that the offset has a good value
+      `ntpdate -q vizzy-desktop`
