@@ -1,4 +1,4 @@
-## Kokam cells for the torso motors and vizzy-desktop
+## Kokam cells (Power the torso's motors and vizzy-desktop)
 
 There is a display attached to the batteries that show the current voltage value of each one of the cells.
 
