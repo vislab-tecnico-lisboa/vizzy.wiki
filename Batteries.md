@@ -10,5 +10,6 @@ The recommended minimum value is 3.6V for one of the cells
 ## Segway
 The current voltage of the battery is available on the topic `/segway_rmp_node/segway_status`, in the field `ui_battery`
 
-* Fully charged, ui_battery: 9.11250019073 
+* Charger Connected, ui_battery: 9.11250019073 
 * First low load beep, ui_battery: 5.73750019073
+* Fully Charged , ui_battery: 6.40000009537
