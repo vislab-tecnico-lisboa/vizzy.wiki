@@ -1,11 +1,11 @@
-# Computer: 
+## Computer: 
 * Processor : Intel(R) Core(TM) i7-3930K CPU @ 3.20GHz
 * Motherboard : ASRock X79 Extreme 4
 * Graphics Card: GeForce GTX 1060 Ti
 
 
         
-# Sensors:  
+## Sensors:  
 * Front Laser Scanner: Hokuyo UTM-30LX 
 * Rear Laser Scanner: Hokuyo URH-04LX 
 * Left Eye Camera: PointGrey camera (Dragonfly 2) 648 x 488 @ 30FPS
