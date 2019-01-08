@@ -263,10 +263,12 @@ Aliases for commits, are defined in the file ~/.bash_aliases
 
 # IDS cameras
   * Install the camera driver
+
     tar -xvf uEye-Linux-4.90-64.tgz
     sudo ./ueyesdk-setup-4.90-usb-amd64.gz.run
     sudo /etc/init.d/ueyeusbdrc start
   * Install the ROS interface
+
     git clone https://github.com/anqixu/ueye_cam.git
     Compile the driver
 
