@@ -236,11 +236,14 @@ Download and compile the segway_rmp packate to your catkin_ws/src
     git clone https://github.com/segwayrmp/segway_rmp.git
     catkin_make
 
-Add vizzy user to the dialout group (for laser and segway) and video group (for the firewire cameras)
+Add vizzy user to the dialout group (for laser and segway)
 
     sudo adduser vizzy dialout
-    sudo adduser vizzy video
-    
+
+Change the persmissions of the USB port of the segway and the lasers
+    sudo chmod 666 /dev/ttyUSB0
+    sudo chmod 666 /dev/ttyACM* (0-1)
+   
 
 # Install the laser packages
     sudo apt-get install ros-kinetic-urg-node
@@ -256,7 +259,12 @@ Global user configuration
 
 Aliases for commits, are defined in the file ~/.bash_aliases
 
-    git-commit-as-<github username>
+    git-commit-as-<github username>='git commit --author="Alexandre Antunes <email-github-account>"'
+
+# IDS cameras
+    tar -xvf uEye-Linux-4.90-64.tgz
+    sudo ./ueyesdk-setup-4.90-usb-amd64.gz.run
+    sudo /etc/init.d/ueyeusbdrc start
 
 # Openpose
   * Install opencv 3.2 [from sources](https://github.com/BVLC/caffe/wiki/OpenCV-3.2-Installation-Guide-on-Ubuntu-16.04) 
