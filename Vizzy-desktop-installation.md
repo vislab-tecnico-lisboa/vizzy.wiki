@@ -270,7 +270,7 @@ Aliases for commits, are defined in the file ~/.bash_aliases
   * Install the ROS interface
 
         git clone https://github.com/anqixu/ueye_cam.git
-        Compile the driver
+  Compile the driver
 
 
 # Openpose
