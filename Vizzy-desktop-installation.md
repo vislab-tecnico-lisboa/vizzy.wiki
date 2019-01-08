@@ -259,12 +259,17 @@ Global user configuration
 
 Aliases for commits, are defined in the file ~/.bash_aliases
 
-    git-commit-as-<github username>='git commit --author="Alexandre Antunes <email-github-account>"'
+    git-commit-as-<github username>='git commit --author="Name surname <email-github-account>"'
 
 # IDS cameras
+  * Install the camera driver
     tar -xvf uEye-Linux-4.90-64.tgz
     sudo ./ueyesdk-setup-4.90-usb-amd64.gz.run
     sudo /etc/init.d/ueyeusbdrc start
+  * Install the ROS interface
+    git clone https://github.com/anqixu/ueye_cam.git
+    Compile the driver
+
 
 # Openpose
   * Install opencv 3.2 [from sources](https://github.com/BVLC/caffe/wiki/OpenCV-3.2-Installation-Guide-on-Ubuntu-16.04) 
