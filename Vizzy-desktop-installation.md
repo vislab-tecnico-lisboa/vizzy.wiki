@@ -269,6 +269,7 @@ Aliases for commits, are defined in the file ~/.bash_aliases
         sudo /etc/init.d/ueyeusbdrc start
   * Install the ROS interface
     Compile the driver
+
         git clone https://github.com/anqixu/ueye_cam.git
 
 
