@@ -140,6 +140,7 @@ Then select the visualization file (.rviz) set for the navigation/person followe
 * Segway does not turn on
 * Control boards firmware initialization. Run canLoader
 * Torn power/control cable
+* Fingers are not at home position before the robot is shutdown (either normally or due to a trouble). You need to start the yarprobotinterface program with a configuration file that allows to move the fingers on negative encoder values. Issue the command `yarprobotinterface --from yarprobotinterfacecalibfingers.ini`, then open the motor control GUI yarpmotorgui by `yarpmotorgui --robot vizzy --context vizzyRobotMotorGui --from vizzy_robot_motor_gui.ini` and move the finger to the correct home position. Remember to do a power off/power on cycle on the controlboards to reset the encoders.
 * Vizzy-desktop does not boot up properly. There are two known problems:
     * The battery of the motherboard is discharged and the motherboard displays an error related with NVRAM settings before shuts down. Check the error in the [error code file](files/Vizzy_motherboard_error_codes.pdf "Motherboad errors PDF"). If it is an NVRAM error, change the motherboard battery and restart the computer.
     * After rebooting the disk several times on linux, there is a regular checkdisk that needs user intervention by pushing the key "S" to skip the check. Thus, you need to plug a keyboard before booting vizzy-desktop and wait for around 1 minute and then press the "S" key.
