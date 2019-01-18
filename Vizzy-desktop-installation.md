@@ -229,7 +229,7 @@ First install the required package:
 
     sudo apt-get install ros-kinetic-serial
 
-Install http://segwayrmp.github.io/libsegwayrmp/
+Install http://segwayrmp.github.io/libsegwayrmp/, using the serial library from https://github.com/wjwwood/serial
 
 Download and compile the segway_rmp packate to your catkin_ws/src
 
@@ -241,6 +241,7 @@ Add vizzy user to the dialout group (for laser and segway)
     sudo adduser vizzy dialout
 
 Change the persmissions of the USB port of the segway and the lasers
+
     sudo chmod 666 /dev/ttyUSB0
     sudo chmod 666 /dev/ttyACM* (0-1)
    
