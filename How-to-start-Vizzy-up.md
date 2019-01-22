@@ -145,7 +145,7 @@ Then select the visualization file (.rviz) set for the navigation/person followe
     * The battery of the motherboard is discharged and the motherboard displays an error related with NVRAM settings before shuts down. Check the error in the [error code file](files/Vizzy_motherboard_error_codes.pdf "Motherboad errors PDF"). If it is an NVRAM error, change the motherboard battery and restart the computer.
     * After rebooting the disk several times on linux, there is a regular checkdisk that needs user intervention by pushing the key "S" to skip the check. Thus, you need to plug a keyboard before booting vizzy-desktop and wait for around 1 minute and then press the "S" key.
 * If the clocks on vizzy-desktop and a networked device (vizzy-laptop for instance) are not synchronized tf's throw an exception (extrapolation into the future/past). The most successful setup until now, has Vizzy's laptop as an ntp server for Vizzy. To do that follow the following steps:
-  1. Install ntpdate on Vizzy and on the laptop: `sudo apt install ntpdate`
+  1. Install ntpdate on Vizzy and on the laptop: `sudo apt install ntpdate && sudo apt install ntp`
   2. Edit the configuration file on laptop: `sudo vim /etc/ntp.conf` and on the last lines of the file add:
     ```bash
     # Allow LAN machines to synchronize with this ntp server
@@ -160,7 +160,7 @@ Then select the visualization file (.rviz) set for the navigation/person followe
       The output should be something like `server 10.10.1.80, stratum 3, offset -0.001962, delay 0.02850`
       If the offset is greater than 1ms, you should synchronize the clock with the following commands on vizzy-desktop:
       `sudo service ntp stop`
-      `sudo ntpdate vizzy-desktop`
+      `ntpdate -q 10.10.1.82`
       `sudo service ntp start`
 
       It might take several trials to succeed. 
