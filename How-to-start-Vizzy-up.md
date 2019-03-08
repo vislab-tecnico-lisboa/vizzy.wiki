@@ -86,7 +86,7 @@ rosrun rviz rviz
 ```
 Then select the visualization file (.rviz) set for the navigation/person follower demo.
 
-# Running the ball tracker and grasping demo (currently not working)
+# Running the ball tracker and grasping demo (YARP demo - currently not working)
 
 The ball tracking and grasping requires three yarpmanager applications:
 * Vizzy_Startup_with_ROS
