@@ -77,7 +77,10 @@ The desired procedure is to have just one launcher that starts all the needed no
   quit
 ```
 
-The above commands move the arms to a rest position for navigation. Finally, for visualization purposes, execute rviz:
+The above commands move the arms to a rest position for navigation. 
+
+## Visualization
+Finally, for visualization purposes, execute rviz:
 ```
 rosrun rviz rviz
 ```
