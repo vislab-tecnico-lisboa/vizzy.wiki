@@ -79,6 +79,26 @@ The desired procedure is to have just one launcher that starts all the needed no
 
 The above commands move the arms to a rest position for navigation. 
 
+* roslaunch (at vizzy-desktop), that starts the Segway RMP 50 driver and controller, laser, cameras in ROS, URDF spawner and other ROS modules for different demos. Our rule of thumb is to have one launcher file for each demo. Before running this, verify that the Segway is charged and on.
+If you want to __run the navigation__ that interacts with rViz markers at the seventh floor of ISR, run:
+```
+roslaunch vizzy_demos pedestrian_following_real.launch
+```
+If you want to __run the same launcher, but using a different map__, just add the map_file parameter. For the above example would be:
+```
+roslaunch vizzy_demos pedestrian_following_real.launch  map_file:=empty.yaml
+```
+If you want to __run the person detection and tracking only__ (the robot does not follow the person using the segway), run:
+```
+roslaunch vizzy_demos pedestrian_following_real.launch map_file:=empty.yaml follower:=false
+```
+If you are going to __run only the ball tracker__, the roslaunch command is:
+```
+roslaunch vizzy_demos follower_and_gestures_real.launch
+```
+In the case above, the robot is not going to detect people and the ROS camera driver of the dragonfly cameras is not executed.
+**Important**: For any of the above demos you still need to start the motors (yarpmanager Application Vizzy_Startup_with_ROS explained in Section 7)
+
 ## Visualization
 Finally, for visualization purposes, execute rviz:
 ```
