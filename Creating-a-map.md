@@ -112,6 +112,6 @@ roslaunch vizzy_speech_servers fullWozSystem.launch map_file:=fancy_name_for_a_m
 
 If it does not work, then that means your launcher is not receiving these arguments, and in that case you should add them!
 
-Now both the Wizard and Vizzy can see dangerous areas as gray pixels:
+The map was loaded and both Vizzy and Wizard can seen dangerous areas as gray pixels:
 
 ![Invisible obstacles on map](images/invisible_obstacles.jpg)
