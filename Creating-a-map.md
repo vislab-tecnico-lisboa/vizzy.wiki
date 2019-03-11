@@ -4,6 +4,12 @@
 
 We currently use gmapping to create maps with Vizzy's front laser. This page presents a way to create new maps, edit them (if needed) and use them.
 
+* Required YARP applications (right click on each Module and hit *run*):
+  * On Entities -> Application -> Vizzy_Startup_with_ROS (double click to open window):
+    * yarprobotinterface
+    * yarpidl_rosmsg
+    * vizzyUpperBodyJoints
+
 ## 1) Launching the map creator demo
 
 To make the process (just a bit) less cumbersome we created two launch files in the *vizzy_demos* package. The first step is to run (on vizzy-desktop after doing *ssh* or *mosh*) the appropriate launcher for this:
@@ -112,6 +118,6 @@ roslaunch vizzy_speech_servers fullWozSystem.launch map_file:=fancy_name_for_a_m
 
 If it does not work, then that means your launcher is not receiving these arguments, and in that case you should add them!
 
-The map was loaded and both Vizzy and Wizard can seen dangerous areas as gray pixels:
+The map was loaded and both Vizzy and Wizard can see dangerous areas as gray pixels:
 
 ![Invisible obstacles on map](images/invisible_obstacles.jpg)

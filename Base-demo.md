@@ -40,7 +40,7 @@ To activate teleoperation with the W, A, S and D keyboard keys you can press the
 
 If you want Vizzy to autonomously navigate to a goal in the map use the *2D Nav Goal* tool and click on the desired pose on the map. The robot will start navigating there.
 
-If you notice that the robot is not will localized, help it out by saying where it is with the *2D Pose Estimate* tool. The laser readings (red) should be approximately matched with the map walls:
+If you notice that the robot is not well localized, help it out by saying where it is with the *2D Pose Estimate* tool. The laser readings (red) should be approximately matched with the map walls:
 
 ![Pose estimation](images/estimation.gif)
 
