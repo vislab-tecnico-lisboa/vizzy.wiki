@@ -128,15 +128,15 @@ mosh vizzy@vizzy-desktop
 As stated before, the rule of thumb is to only run one launch file for each demo. Therefore you should choose **ONLY ONE** of the following demos:
 
 ### Base demo with navigation and gaze
-[Base demo wiki page](Base_demo.md)
+[Base demo wiki page](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Base-demo)
 
 
 ### Creating and using new map
-[Creating a new map](Creating-a-map.md)
+[Creating a new map](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Creating-a-map)
 
 ### Wizard of Oz demo
 
-[Wizard of Oz demo](Wizard-of-Oz-demo.md)
+[Wizard of Oz demo](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Wizard-of-Oz-demo)
 
 ### Pedestrian following demo
 
