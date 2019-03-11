@@ -1,0 +1,1 @@
+![Vizzy manual](images/vizzy_manual.png)
