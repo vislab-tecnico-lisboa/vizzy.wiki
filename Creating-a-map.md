@@ -104,13 +104,13 @@ Now that the files are ready you can use this map in your demos in two ways:
 
 ### a) Launch the file with map name arguments
 
-When launching the demo just set the map_file and obstacle_map_file arguments to the name of your new map. For instance, for the [Base demo](Base_demo.md) (this is a single line command!):
+When launching the demo just set the map_file and obstacle_map_file arguments to the name of your new map. For instance, for the [Base demo wiki page](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Base-demo) (this is a single line command!):
 
 ```
 roslaunch vizzy_launch vizzy_real.launch map_file:=fancy_name_for_a_map.yaml obstacles_map_file:=fancy_name_for_a_map_obst.yaml 
 ```
 
-Or for the [Wizard of Oz demo](Wizard-of-Oz-demo.md) (**reminder: this is a single line command!**):
+Or for the [Wizard of Oz demo](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Wizard-of-Oz-demo) (**reminder: this is a single line command!**):
 
 ```
 roslaunch vizzy_speech_servers fullWozSystem.launch map_file:=fancy_name_for_a_map.yaml obstacles_map_file:=fancy_name_for_a_map_obst.yaml 
