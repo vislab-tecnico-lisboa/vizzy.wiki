@@ -3,4 +3,11 @@
 1. [Home](https://github.com/vislab-tecnico-lisboa/vizzy/wiki)
 2. [How to start Vizzy up](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/How-to-start-Vizzy-up)
 3. [ROS Demos](https://github.com/vislab-tecnico-lisboa/vizzy/wiki)
-  1. 
+    * [Base demo](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Base-demo)
+    * [Creating a map](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Creating-a-map)
+    * [Wizard of Oz demo](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Wizard-of-Oz-demo)
+4. [Vizzy desktop instalation](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Vizzy-desktop-installation)
+    * [Notes on Z390](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Notes-on-Z390-installation)
+5. [Vizzy laptop configuration](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Vizzy's-Laptop-configuration)
+6. [Hardware](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Hardware)
+7. [Videos](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Videos)
