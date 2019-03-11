@@ -4,13 +4,15 @@
 
 * __Segway RMP 50__. To charge the battery, plug the cable to the electric plug on one side and the three hole plug to the Segway. There are two lights next to the plug, the important one is the rightmost one. If the plug on the segway side is connected properly and the battery is charging, the red light should turn on. If the battery is charged, the light turns off during 5 minutes. If the light is red, means that is still charging. If you hear a beep every second, the battery is low and you have to plug it for charging, otherwise at some point it will beep almost continuously and will shut down.
 
-* __Control/Power Boards and motors__. There is an emergency button (See picture below) that switches off the power to the motors and control boards. It is a red button in a yellow box. Push the button to interrupt the power supply. To resume the power supply, turn the button until is lifted up a little.
+* __Control/Power Boards and motors__. There is an emergency button (See picture below) that switches off the power to the motors and control boards. It is a red button in a yellow box. Push the button to interrupt the power supply. To resume the power supply, turn the button until is lifted up a little. **This button does NOT stop the segway!** The segway has a separate power cord that you can pull to stop it during an emergency.
 
-[[images/1 20160720_164523.jpg]]
+![Emergency button](images/emergency.jpg)
 
 # Connections overview
 
-* __Battery to power source__. There is one cable that connects the battery to the power source. The cable is divided in two and connected by a plug similar to the main battery charging. This plug is usually connected, so most of time you should not need to touch it. But in case the main battery is totally uncharged, unplug that connector and plug the adaptor directly to the battery during 5 minutes.
+* __Battery to power source__. There is one cable that connects the battery to the power source. The cable is divided in two and connected by a plug similar to the main battery charging. ~~This plug is usually connected, so most of time you should not need to touch it.~~ Since we are fixing an issue with the power relay, this cable should be unplugged after Vizzy is shutdown. In case the main battery is totally uncharged, unplug that connector and plug the adaptor directly to the battery during 5 minutes.
+
+![Power cable](images/cable_power.jpg)
 
 * __CAN communication board to control boards and power boards__. This communication board has two important lights: One on the connection side, where there are four gray cables connected. This orange light turns on when the pc turns on and indicates that everything booted up properly. The second light is located in the middle of the board, between the board and the hard disk. If that light is blinking and the motors are off, it means that there should be a problem with the communication. In this case run the canLoader (which will be explained in the troubleshooting section.
 
@@ -18,30 +20,41 @@
 
 # Turning PC, Segway, control boards and motors on.
 
-There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch, which provides battery power to the pc and power boards of motor control (See picture below) [[images/2 20160720_164434.jpg]]. The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard, which is next to the error digital display of the motherboard, at the left side of the RESET button (See picture below) [[images/3 20160721_112156.jpg]]. The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. The segway has two buttons, a yellow button with a thunder and a green button. Push first the green button on and then the yellow one. [[images/4a 20160720_164718.jpg]] [[images/4b 20160720_164739.jpg]] [[images/4c 20160720_164750.jpg]] The sequence is illustrated in the above picture.
+There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch (currently does nothing due to a relay problem), which provides battery power to the pc and power boards of motor control (See picture below). ![Switches](images/2&#32;20160720_164434.jpg) The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard in the robot's front right corner approximately (See picture below) ![Power button](images/power_button.jpg). The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. The segway has two buttons, a yellow button with a thunder and a green button. Push first the green button on and then the yellow one. ![Segway off](images/4a&#32;20160720_164718.jpg) ![Segway green on](images/4b&#32;20160720_164739.jpg) ![Segway yellow on](images/4c&#32;20160720_164750.jpg) The sequence is illustrated in the above picture.
 
-# Laptop configuration (vislab-PORTEGE-R930).
+# Laptop configuration (vizzy-laptop).
 
-After turning on the laptop, select the Ubuntu option in the boot loader. Then, login with user vizzy and the corresponding password. In order to connect remotely to the PC (vizzy-desktop), find the wireless Access Point Vizzy_ap and connect to it. The IP addresses are:
+After turning on the laptop, select the Ubuntu option in the boot loader. Then, login with user vizzy and the corresponding password. In order to connect remotely to the PC (vizzy-desktop), find the wireless Access Point Vizzy_5G and connect to it. The IP addresses are:
 
 ```
 10.10.1.90	Access Point (Vizzy 5G)
 10.10.1.80	vizzy-desktop
-10.10.1.53	vislab-PORTEGE-R930 (The new laptot's name is vizzy-laptop)
+10.10.1.83	vizzy-laptop (check this out)
+10.10.1.53	vislab-PORTEGE-R930 (Old laptop. The new laptop's name is vizzy-laptop)
 ```
 
 In case something is not working, the connection to the Access Point may be the problem. There is also the option of connecting the laptop to the Access Point with Ethernet cable, which is very useful if you want to debug code and run GUI software such as yarpmmotorgui and yarplogger. To do this, just plug the Ethernet cable from the laptop to the router and select the connection “Ethernet 10.10.1.53” (TBD on the new laptop)
 
+## Connecting with other devices
+
+If you want to connect to Vizzy_5G with another device (computer, tablet, phone, etc...) you will need to manually configure your IP address, since Vizzy does not have an active DHCP server. You will need to choose an IP address that is different from the ones in the previous list.
+
 # Vizzy's PC (vizzy-desktop) network configuration.
 
-## ISR network configuration
-The Access Point (AP, named Vizzy_5G) does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the purple ethernet cable underneath the table where Vizzy usually is, and plug it to the router, which allows to connect to the 10.10.1.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. The gateway (10.10.1.254) needs to be set properly.
+## Communication with Vizzy
 
-## Outside ISR network configuration using Vodafone modem
+The default way to communicate with Vizzy is through its Wi-Fi network's Access Point (AP, named Vizzy_5G). You should connect vizzy-laptop (or other device) to the Vizzy_5G Wi-Fi network.
+
+## Connecting Vizzy to the internet in ISR
+The AP does not provide internet access to vizzy-desktop. So if you want to access the internet (usually just for commits and pulls), you need to connect the purple ethernet cable underneath the table where Vizzy usually is, and plug it to the router, which allows to connect to the 10.10.1.X network (visnet). In order to check the wired connection, ping to 10.10.1.80. The default connection is through the AP and to set it up you just need to plug the short purple cable between the AP and the ethernet plug of vizzy-desktop. If any of the connections does not work  just unplug the ethernet cable and wait for 30 seconds, and then connect it again. The gateway (10.10.1.254) needs to be set properly.
+
+## Connecting Vizzy to the internet outside ISR using Vodafone modem
 The difference to the above connection, is just to delete the gateway from the Vizzy5G connection using the command ```sudo nm-connection-editor```, and plug the Vodafone wifi modem to one of the USB ports. You may need to unplug and plug again the network cable on vizzy-desktop.
 
 
 # Running software
+
+## YARP
 
 * icub-cluster.py (at laptop), graphical interface for running yarpserver and yarprun remotely. The command to be run in a terminal is as follows:
 ```
@@ -54,18 +67,19 @@ Finally, click on the ros checkbox and run `yarpserver (Run)` and `yarp run (Run
 ```
 yarpmanager --from robots/vizzy/ymanager.ini
 ```
-An example of the GUI after issuing the command is in the Figure below. [[images/5 yarpmanager0.png]] You can see several folders in the Entities box. The only one you will use is the Applications one.
-After selecting the Applications folder, several Applications will show up. The current files in the vislab-PORTEGE-R930 laptop will display as follows [[images/6 yarpmanagerOne.png]]
-According to the demo, you will select some of the Applications displayed. A list of current demos and required applications is shown in the next section.
+An example of the GUI after issuing the command is in the Figure below. ![yarpmanager](images/5&#32;yarpmanager0.png) You can see several folders in the Entities box. The only one you will use is the Applications one.
+After selecting the Applications folder, several Applications will show up. The current files in the vizzy-laptop laptop will display as follows ![yarpmanager](images/6&#32;yarpmanagerOne.png)
 
-* yarpmotorgui (at vizzy-desktop), graphical interface for controlling the torso, head and arm motors
-```
-yarpmotorgui --robot vizzy --context vizzyRobotMotorGui --from vizzy_robot_motor_gui.ini
-```
+You can run a YARP module after opening an application window selecting the module and either clicking the *Run selected* button (green button) or right clicking the module and hitting *run*:
 
-# Running ROS demos.
+![yarpmanagerun](images/yarpmanager_run.jpg)
 
-The desired procedure is to have just one launcher that starts all the needed nodes for the demo (usually this should be done at vizzy-desktop, to avoid as much as possible sending lots of data through the wireless). Currently we have the navigation and the pedestrian follower (mentioned in Section 6.b). As mentioned in Section 7, in addition to the roslaunch demo you need to run: (i) icub-cluster and (ii) yarpmanager application Vizzy_Startup_with_ROS. Then issue the following commands in a terminal:
+
+Depending on the demo you want to run, you will select some of the Modules displayed. You can check the list of required YARP Modules for each demo on each demo section. **You need to run the YARP applications before running the roslaunch!**
+
+## Arms in rest postion
+
+After running all the necessary yarp modules for your demo issue the following commands in a terminal:
 
 ```
   simpleClient --robot vizzy --part left_shoulder_arm
@@ -77,34 +91,70 @@ The desired procedure is to have just one launcher that starts all the needed no
   quit
 ```
 
-The above commands move the arms to a rest position for navigation. 
+The above commands move the arms to a rest position for navigation.
 
-* roslaunch (at vizzy-desktop), that starts the Segway RMP 50 driver and controller, laser, cameras in ROS, URDF spawner and other ROS modules for different demos. Our rule of thumb is to have one launcher file for each demo. Before running this, verify that the Segway is charged and on.
-If you want to __run the navigation__ that interacts with rViz markers at the seventh floor of ISR, run:
-```
-roslaunch vizzy_demos pedestrian_following_real.launch
-```
-If you want to __run the same launcher, but using a different map__, just add the map_file parameter. For the above example would be:
-```
-roslaunch vizzy_demos pedestrian_following_real.launch  map_file:=empty.yaml
-```
-If you want to __run the person detection and tracking only__ (the robot does not follow the person using the segway), run:
-```
-roslaunch vizzy_demos pedestrian_following_real.launch map_file:=empty.yaml follower:=false
-```
-If you are going to __run only the ball tracker__, the roslaunch command is:
-```
-roslaunch vizzy_demos follower_and_gestures_real.launch
-```
-In the case above, the robot is not going to detect people and the ROS camera driver of the dragonfly cameras is not executed.
-**Important**: For any of the above demos you still need to start the motors (yarpmanager Application Vizzy_Startup_with_ROS explained in Section 7)
+## yarpmotorgui
 
-## Visualization
-Finally, for visualization purposes, execute rviz:
+If you need to directly control the torso, head and arm motors you can use the yarpmotorgui. You can execute it in vizzy-desktop (after ssh to vizzy-desktop) or vizzy-laptop with the following command
+
 ```
-rosrun rviz rviz
+yarpmotorgui --robot vizzy --context vizzyRobotMotorGui --from vizzy_robot_motor_gui.ini
 ```
-Then select the visualization file (.rviz) set for the navigation/person follower demo.
+
+# Running ROS demos.
+
+The desired procedure is to have just one launcher that starts all the needed nodes for the demo (usually this should be done at vizzy-desktop, to avoid as much as possible sending lots of data through the wireless). As mentioned in the previous section, in addition to the roslaunch demo you need to run: (i) icub-cluster and (ii) yarpmanager applications. 
+
+Our rule of thumb is to have one launcher file for each demo. Before running a launcher, verify that the Segway is charged and on and all necessary yarp applications are running.
+
+## Connect to vizzy-desktop
+
+You should launch demos on vizzy-desktop. Therefore you need to connect to it first either through ssh:
+
+```
+ssh vizzy@vizzy-desktop
+```
+
+**OR** mosh:
+
+```
+mosh vizzy@vizzy-desktop
+```
+
+**We recommend using mosh instead of ssh since it supports intermittent connectivity and roaming.** This way, the demo will continue its execution on Vizzy without hanging even if the connection between Vizzy and the laptop is lost. The connection will also recover from losses and even IP changes. **This is crucial for environments with a lot of Wi-Fi connections.**
+
+## ROS demos
+
+As stated before, the rule of thumb is to only run one launch file for each demo. Therefore you should choose **ONLY ONE** of the following demos:
+
+### Base demo with navigation and gaze
+[Base demo wiki page](Base_demo.md)
+
+
+### Creating and using new map
+[Creating a new map](Creating-a-map.md)
+
+### Wizard of Oz demo
+
+[Wizard of Oz demo](Wizard-of-Oz-demo.md)
+
+### Pedestrian following demo
+
+TODO
+
+
+
+# Turning Vizzy off
+
+Kill all running applications in the inverse order that they were launched. (Ctrl + C on terminal based applications, and stop button on yarp applications). 
+
+After turning everything off turn its time to turn the robot itself off. On a terminal connected to vizzy-desktop through *ssh* or *mosh* execute the following:
+
+```
+sudo shutdown -h now
+```
+After Vizzy's PC is turned off, turn the segway off (inverse instructions to turn on) and the board switches off. Finally disconnect the battery to power source cable (second image on this page) to make sure Vizzy's battery is not discharging.
+
 
 # Running the ball tracker and grasping demo (YARP demo - currently not working)
 
