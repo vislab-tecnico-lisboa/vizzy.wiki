@@ -81,13 +81,27 @@ You should hear Vizzy *breathing* every 7 seconds.
 
 ## Acessing the speech interface
 
-The easiest way to speak with Vizzy is using the *vizzy_web_oz* interface from [vizzy_speech package](https://github.com/vislab-tecnico-lisboa/vizzy_speech). To use it you need a device connected to Vizzy_5G network. Since it does not have DHCP you need to manually assign an IP to your device if you have not connected to Vizzy_5G before. Obviously your IP need to be unique on the network. I would recommend something like: 10.10.1.1XX (like 10.10.1.112 or 10.10.1.129).
+The easiest way to speak with Vizzy is using the *vizzy_web_oz* interface from [vizzy_speech package](https://github.com/vislab-tecnico-lisboa/vizzy_speech). To use it you need a device connected to Vizzy_5G network. 
 
-### On Vizzy laptop
+### The web interface
+
+You can access the speech interface from a web browser on the following address: http://10.10.1.80/vizzy_web_woz/index.html
+
+For that to work your device needs to be configured on Vizzy's network (see the subsection bellow).
+
+Previously to going to a place without internet you should cache all predefined utterances. If the robot cannot speak one of the utterances (because its not on cache and it does not have internet) it will cough.
+
+You can also write down custom utterances but you need internet for that.
+
+### Network configuration
+
+Since Vizzy_5G does not have DHCP you need to manually assign an IP to your device if you have not connected to Vizzy_5G before. Obviously your IP need to be unique on the network. I would recommend something like: 10.10.1.1XX (like 10.10.1.112 or 10.10.1.129).
+
+* **On Vizzy laptop**
 
 Nothing to be done. Everything is configured!
 
-### Manually configuring Vizzy_5G on Ubuntu
+* **Manually configuring Vizzy_5G on Ubuntu**
 
 Just watch the following animations:
 
@@ -95,7 +109,7 @@ Just watch the following animations:
 
 ![WiFi Ubuntu test](images/wifi_ubuntu2.gif)
 
-### Manually configuring Vizzy_5G on Android
+* **Manually configuring Vizzy_5G on Android**
 
 1. Go to Settings
 2. Tap Network & internet Wi-Fi.
@@ -110,3 +124,5 @@ Just watch the following animations:
 11. DNS 1: 10.0.0.1
 
 If Vizzy_5G does not work (you have a crappy tablet/computer/phone), try using Vizzy network instead
+
+
