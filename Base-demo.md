@@ -3,9 +3,9 @@
 With this themo Vizzy can navigate (autonomously or manually) and direct its gaze.
 
 
-* Required YARP applications (right click on each Module and hit *run*):
+* Required [YARP applications](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/How-to-start-Vizzy-up#yarp) (right click on each Module and hit *run*):
   * On Entities -> Application -> Vizzy_Startup_with_ROS (double click to open window):
-    * yarprobotinterface
+    * yarprobotinterface (**the robot will move to calibrate!**)
     * yarpidl_rosmsg
     * vizzyUpperBodyJoints
     * vizzy_iKinGazeCtrl

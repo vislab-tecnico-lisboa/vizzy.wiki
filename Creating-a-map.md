@@ -4,9 +4,9 @@
 
 We currently use gmapping to create maps with Vizzy's front laser. This page presents a way to create new maps, edit them (if needed) and use them.
 
-* Required YARP applications (right click on each Module and hit *run*):
+* Required [YARP applications](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/How-to-start-Vizzy-up#yarp) (right click on each Module and hit *run*):
   * On Entities -> Application -> Vizzy_Startup_with_ROS (double click to open window):
-    * yarprobotinterface
+    * yarprobotinterface (**the robot will move to calibrate!**)
     * yarpidl_rosmsg
     * vizzyUpperBodyJoints
 
