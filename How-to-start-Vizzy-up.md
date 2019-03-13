@@ -111,7 +111,7 @@ yarpmanager --from robots/vizzy/ymanager.ini
 An example of the GUI after issuing the command is in the Figure below. ![yarpmanager](images/5&#32;yarpmanager0.png) You can see several folders in the Entities box. The only one you will use is the Applications one.
 After selecting the Applications folder, several Applications will show up. The current files in the vizzy-laptop laptop will display as follows ![yarpmanager](images/6&#32;yarpmanagerOne.png)
 
-You can run a YARP module after opening an application window selecting the module and either clicking the *Run selected* button (green button) or right clicking the module and hitting *run*:
+You can run a YARP module after opening an application window selecting the module and either clicking the *Run selected* button (green button) or right clicking the module and hitting *run*. The yarprobotinterface module will initiate the calibration process (**the robot will move!**):
 
 ![yarpmanagerun](images/yarpmanager_run.jpg)
 
