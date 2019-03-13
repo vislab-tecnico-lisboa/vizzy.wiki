@@ -1,8 +1,14 @@
 # Power sources and emergency buttons
 
-* __Main battery__. This battery has an adaptor (Kokan) that is plugged to the electric plug on one side and the battery plug on the other side. Connect it to the only free plug that is on the back of the robot, and then turn on the adaptor. Wait for  5 seconds while some lights blink. After that, if a red light is continuously on, the battery is charging. If a light is green, the battery is charged. Important: Do not leave the adaptor on after the battery is charged, because it will not charge anymore. Leave the adaptor off for a while and then turn it back on.
+* __Main battery__. This battery has an adaptor (Kokam) that is plugged to the electric plug on one side and the battery plug on the other side. Connect it to the only free plug that is on the back of the robot (the one that says **CHARGE**), and then turn on the adaptor. Wait for  5 seconds while some lights blink. After that, if a red light is continuously on, the battery is charging. If a light is green, the battery is charged. Important: Do not leave the adaptor on after the battery is charged, because it will not charge anymore. Leave the adaptor off for a while and then turn it back on. **(This is a temporary solution until the Docking Station is complete).**
+
+![Plugging charger](images/charge.gif)
 
 * __Segway RMP 50__. To charge the battery, plug the cable to the electric plug on one side and the three hole plug to the Segway. There are two lights next to the plug, the important one is the rightmost one. If the plug on the segway side is connected properly and the battery is charging, the red light should turn on. If the battery is charged, the light turns off during 5 minutes. If the light is red, means that is still charging. If you hear a beep every second, the battery is low and you have to plug it for charging, otherwise at some point it will beep almost continuously and will shut down.
+
+The segway charging cable is also temporary, until the Docking Station is complete.
+
+![Plugging segway charger](images/segway_charger.gif)
 
 * __Control/Power Boards and motors__. There is an emergency button (See picture below) that switches off the power to the motors and control boards. It is a red button in a yellow box. Push the button to interrupt the power supply. To resume the power supply, turn the button until is lifted up a little. **This button does NOT stop the segway!** The segway has a separate power cord that you can pull to stop it during an emergency.
 
@@ -10,13 +16,13 @@
 
 # Connections overview
 
-* __Battery to power source__. There is one cable that connects the battery to the power source. The cable is divided in two and connected by a plug similar to the main battery charging. ~~This plug is usually connected, so most of time you should not need to touch it.~~ Since we are fixing an issue with the power relay, this cable should be unplugged after Vizzy is shutdown. In case the main battery is totally uncharged, unplug that connector and plug the adaptor directly to the battery during 5 minutes.
+* __Battery to power source__. There is one cable that connects the battery to the power source (saying *LOAD*). The cable is divided in two and connected by a plug similar to the main battery charging. ~~This plug is usually connected, so most of time you should not need to touch it.~~ Since we are fixing an issue with the power relay, this cable should be unplugged after Vizzy is shutdown. In case the main battery is totally uncharged, unplug that connector and plug the adaptor directly to the battery during 5 minutes.
 
-![Power cable](images/cable_power.jpg)
+![Power cable](images/load.gif)
 
-* __CAN communication board to control boards and power boards__. This communication board has two important lights: One on the connection side, where there are four gray cables connected. This orange light turns on when the pc turns on and indicates that everything booted up properly. The second light is located in the middle of the board, between the board and the hard disk. If that light is blinking and the motors are off, it means that there should be a problem with the communication. In this case run the canLoader (which will be explained in the troubleshooting section.
+* __CAN communication board to control boards and power boards__. This communication board has two important lights: One on the connection side, where there are four gray cables connected. This orange light turns on when the pc turns on and indicates that everything booted up properly. The second light is located in the middle of the board, between the board and the hard disk. If that light is blinking and the motors are off, it means that there should be a problem with the communication. In this case run the canLoader (which will be explained in the troubleshooting section).
 
-* Motors to Power/Control Boards
+![Control board](images/control_board.gif)
 
 # Turning PC, Segway, control boards and motors on.
 
@@ -29,7 +35,7 @@ After turning on the laptop, select the Ubuntu option in the boot loader. Then, 
 ```
 10.10.1.90	Access Point (Vizzy 5G)
 10.10.1.80	vizzy-desktop
-10.10.1.83	vizzy-laptop (check this out)
+10.10.1.82	vizzy-laptop (check this out)
 10.10.1.53	vislab-PORTEGE-R930 (Old laptop. The new laptop's name is vizzy-laptop)
 ```
 
@@ -37,7 +43,7 @@ In case something is not working, the connection to the Access Point may be the 
 
 ## Connecting with other devices
 
-If you want to connect to Vizzy_5G with another device (computer, tablet, phone, etc...) you will need to manually configure your IP address, since Vizzy does not have an active DHCP server. You will need to choose an IP address that is different from the ones in the previous list.
+If you want to connect to Vizzy_5G with another device (computer, tablet, phone, etc...) you will need to manually configure your IP address, since Vizzy does not have an active DHCP server. You will need to choose an IP address that is different from the ones in the previous list. (A guide for Ubuntu and Android is on this [page](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Wizard-of-Oz-demo))
 
 # Vizzy's PC (vizzy-desktop) network configuration.
 
@@ -56,17 +62,40 @@ The difference to the above connection, is just to delete the gateway from the V
 
 ## YARP
 
-* icub-cluster.py (at laptop), graphical interface for running yarpserver and yarprun remotely. The command to be run in a terminal is as follows:
+* icub-cluster.py (at laptop), graphical interface for running yarpserver and yarprun remotely. You can run the following command in a terminal:
 ```
 icub-cluster.py vizzy-cluster-at-vizzy-laptop.xml
 ```
+
+![cluster terminal](images/cluster_terminal.gif)
+
+**or** use the desktop shortcut:
+
+![cluster desktop](images/cluster_desktop.gif)
+
 Then, click on More, click on the “vizzy-desktop” checkbox and type `roscore` in the framebox. Execute the command and close the small window.
 Finally, click on the ros checkbox and run `yarpserver (Run)` and `yarp run (Run selected)` on vizzy’s laptop. Please verify that all the gray boxes have a green checkbox in them.
 
+
+![launch yarp](images/launch_yarp.gif)
+
+
+You can close this window afterwards if you want.
+
 * yarpmanager (at laptop), graphical interface for running YARP modules
+
+You can execute yarpmanager from the terminal with the following command:
+
 ```
 yarpmanager --from robots/vizzy/ymanager.ini
 ```
+
+![Yarpmanager from terminal](images/manager_terminal.gif)
+
+**or** use the desktop shortcut:
+
+![Yarpmanager from desktop](images/manager_desktop.gif)
+
 An example of the GUI after issuing the command is in the Figure below. ![yarpmanager](images/5&#32;yarpmanager0.png) You can see several folders in the Entities box. The only one you will use is the Applications one.
 After selecting the Applications folder, several Applications will show up. The current files in the vizzy-laptop laptop will display as follows ![yarpmanager](images/6&#32;yarpmanagerOne.png)
 
@@ -75,7 +104,7 @@ You can run a YARP module after opening an application window selecting the modu
 ![yarpmanagerun](images/yarpmanager_run.jpg)
 
 
-Depending on the demo you want to run, you will select some of the Modules displayed. You can check the list of required YARP Modules for each demo on each demo section. **You need to run the YARP applications before running the roslaunch!**
+Depending on the demo you want to run, you will select some of the Modules displayed. You can check the list of required YARP Modules for each demo on each demo section. **You need to run the YARP applications before running the roslaunch!**.
 
 ## Arms in rest postion
 
@@ -109,17 +138,19 @@ Our rule of thumb is to have one launcher file for each demo. Before running a l
 
 ## Connect to vizzy-desktop
 
-You should launch demos on vizzy-desktop. Therefore you need to connect to it first either through ssh:
+You should launch demos on vizzy-desktop. Therefore you need to connect to it first either through ssh with:
 
 ```
 ssh vizzy@vizzy-desktop
 ```
 
-**OR** mosh:
+**OR** mosh with:
 
 ```
 mosh vizzy@vizzy-desktop
 ```
+
+![Mosh connection to vizzy-desktop](images/mosh_connection.gif)
 
 **We recommend using mosh instead of ssh since it supports intermittent connectivity and roaming.** This way, the demo will continue its execution on Vizzy without hanging even if the connection between Vizzy and the laptop is lost. The connection will also recover from losses and even IP changes. **This is crucial for environments with a lot of Wi-Fi connections.**
 
