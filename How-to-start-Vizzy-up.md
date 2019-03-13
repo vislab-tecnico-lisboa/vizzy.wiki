@@ -32,7 +32,10 @@ The segway charging cable is also temporary, until the Docking Station is comple
 
 # Turning PC, Segway, control boards and motors on.
 
-There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch (currently does nothing due to a relay problem), which provides battery power to the pc and power boards of motor control (See picture below). ![Switches](images/2&#32;20160720_164434.jpg) The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard in the robot's front right corner approximately (See picture below) ![Power button](images/power_button.jpg). The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. The segway has two buttons, a yellow button with a thunder and a green button. Push first the green button on and then the yellow one. ![Segway off](images/4a&#32;20160720_164718.jpg) ![Segway green on](images/4b&#32;20160720_164739.jpg) ![Segway yellow on](images/4c&#32;20160720_164750.jpg) The sequence is illustrated in the above picture.
+There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch (currently does nothing due to a relay problem), which provides battery power to the pc and power boards of motor control (See picture below). ![Switches](images/2&#32;20160720_164434.jpg) The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard in the robot's front left corner approximately (See picture below) ![Power button](images/power_button.jpg). The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. When switched on the boards should start blinking:
+
+
+ The segway has two buttons, a yellow button with a thunder and a green button. Push first the green button on and then the yellow one. ![Segway off](images/4a&#32;20160720_164718.jpg) ![Segway green on](images/4b&#32;20160720_164739.jpg) ![Segway yellow on](images/4c&#32;20160720_164750.jpg) The sequence is illustrated in the above picture.
 
 # Laptop configuration (vizzy-laptop).
 
