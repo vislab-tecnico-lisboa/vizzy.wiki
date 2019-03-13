@@ -1,6 +1,6 @@
 # Base demo with navigation and gaze
 
-**Warning: Unplug the Kokam and Segway charging cables if you want to navigate around with the robot!!!** 
+**Warning: Unplug the Kokam (the one that says CHARGE) and Segway charging cables if you want to navigate around with the robot!!!** 
 
 With this themo Vizzy can navigate (autonomously or manually) and direct its gaze.
 
