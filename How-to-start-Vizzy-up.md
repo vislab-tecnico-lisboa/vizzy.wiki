@@ -18,7 +18,8 @@ The segway charging cable is also temporary, until the Docking Station is comple
 ![Emergency button](images/emergency.jpg)
 
 
-**Warning: Unplug the Kokam and Segway charging cables if you want to navigate around with the robot!!!** 
+**Warning: Unplug the Kokam (the one that says CHARGE) and Segway charging cables if you want to navigate around with the robot!!!** 
+
 
 # Connections overview
 
