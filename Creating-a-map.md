@@ -1,5 +1,7 @@
 # Creating a new map
 
+**Warning: Unplug the Kokam and Segway charging cables if you want to navigate around with the robot!!!** 
+
 ## Introduction
 
 We currently use gmapping to create maps with Vizzy's front laser. This page presents a way to create new maps, edit them (if needed) and use them.

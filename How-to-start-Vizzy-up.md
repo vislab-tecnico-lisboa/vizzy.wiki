@@ -1,5 +1,8 @@
 # Power sources and emergency buttons
 
+
+
+
 * __Main battery__. This battery has an adaptor (Kokam) that is plugged to the electric plug on one side and the battery plug on the other side. Connect it to the only free plug that is on the back of the robot (the one that says **CHARGE**), and then turn on the adaptor. Wait for  5 seconds while some lights blink. After that, if a red light is continuously on, the battery is charging. If a light is green, the battery is charged. Important: Do not leave the adaptor on after the battery is charged, because it will not charge anymore. Leave the adaptor off for a while and then turn it back on. **(This is a temporary solution until the Docking Station is complete).**
 
 ![Plugging charger](images/charge.gif)
@@ -13,6 +16,9 @@ The segway charging cable is also temporary, until the Docking Station is comple
 * __Control/Power Boards and motors__. There is an emergency button (See picture below) that switches off the power to the motors and control boards. It is a red button in a yellow box. Push the button to interrupt the power supply. To resume the power supply, turn the button until is lifted up a little. **This button does NOT stop the segway!** The segway has a separate power cord that you can pull to stop it during an emergency.
 
 ![Emergency button](images/emergency.jpg)
+
+
+**Warning: Unplug the Kokam and Segway charging cables if you want to navigate around with the robot!!!** 
 
 # Connections overview
 

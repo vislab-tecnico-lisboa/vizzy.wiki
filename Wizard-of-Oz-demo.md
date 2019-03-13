@@ -1,5 +1,7 @@
 # Wizard of Oz demo
 
+**Warning: Unplug the Kokam and Segway charging cables if you want to navigate around with the robot!!!** 
+
 ## Introduction
 
 This demo lets the user control Vizzy's mobile base (manually or automated), perform simple gestures (wave and handshake), gaze at a target, and speak. For this demo Vizzy needs to have [vizzy_speech](https://github.com/vislab-tecnico-lisboa/vizzy_speech) installed (unless it has been recently formated, you don't have to care about this).
