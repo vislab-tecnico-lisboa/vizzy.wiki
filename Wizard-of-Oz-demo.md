@@ -20,13 +20,13 @@ On a terminal connected to vizzy-desktop (though *ssh* or *mosh*):
 
 
 ```
-roslaunch vizzy_launch vizzy_real.launch
+roslaunch vizzy_speech_servers fullWozSystem.launch
 ```
 
 or, if you want to use a map called *my_map* you run this (check the [Creating a map tutorial](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Creating-a-map) to learn how to create maps):
 
 ```
-roslaunch vizzy_launch vizzy_real.launch map_file:=my_map.yaml obstacles_map_file:=my_map_obst.yaml
+roslaunch vizzy_speech_servers fullWozSystem.launch map_file:=my_map.yaml obstacles_map_file:=my_map_obst.yaml
 ```
 
 ## Launching Rviz
