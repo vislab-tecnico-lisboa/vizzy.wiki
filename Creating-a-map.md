@@ -1,6 +1,6 @@
 # Creating a new map
 
-**Warning: Unplug the Kokam and Segway charging cables if you want to navigate around with the robot!!!** 
+**Warning: Unplug the Kokam (the one that says CHARGE) and Segway charging cables if you want to navigate around with the robot!!!** 
 
 ## Introduction
 
