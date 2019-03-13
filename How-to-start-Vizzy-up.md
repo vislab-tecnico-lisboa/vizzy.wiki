@@ -49,6 +49,8 @@ After turning on the laptop, select the Ubuntu option in the boot loader. Then, 
 10.10.1.53	vislab-PORTEGE-R930 (Old laptop. The new laptop's name is vizzy-laptop)
 ```
 
+The netmask is: 255.255.0.0
+
 In case something is not working, the connection to the Access Point may be the problem. There is also the option of connecting the laptop to the Access Point with Ethernet cable, which is very useful if you want to debug code and run GUI software such as yarpmmotorgui and yarplogger. To do this, just plug the Ethernet cable from the laptop to the router and select the connection “Ethernet 10.10.1.53” (TBD on the new laptop)
 
 ## Connecting with other devices
