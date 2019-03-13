@@ -120,7 +120,7 @@ Depending on the demo you want to run, you will select some of the Modules displ
 
 ## Arms in rest postion
 
-After running all the necessary yarp modules for your demo issue the following commands in a terminal:
+After running all the necessary yarp modules for your demo issue the following commands in a new terminal:
 
 ```
   simpleClient --robot vizzy --part left_shoulder_arm
