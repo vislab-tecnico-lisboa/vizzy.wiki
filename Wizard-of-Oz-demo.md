@@ -19,6 +19,9 @@ This demo lets the user control Vizzy's mobile base (manually or automated), per
     * fixationPointActionBridge
 
 
+![YARP modules](images/base_demo_yarp.gif)
+
+
 On a terminal connected to vizzy-desktop (though *ssh* or *mosh*):
 
 

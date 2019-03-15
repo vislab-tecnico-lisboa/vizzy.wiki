@@ -1,39 +1,19 @@
-# Power sources and emergency buttons
+# Introduction
 
+This is the guide to start Vizzy up and prepare it to run the demos. Before following this guide please read the [Hardware page](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Hardware) very carefully. You will have information about the power sources, power plugs, and emergency buttons there. Also information about the cameras that will be needed for sure. **You have been warned!**
 
-
-
-* __Main battery__. This battery has an adaptor (Kokam) that is plugged to the electric plug on one side and the battery plug on the other side. Connect it to the only free plug that is on the back of the robot (the one that says **CHARGE**), and then turn on the adaptor. Wait for  5 seconds while some lights blink. After that, if a red light is continuously on, the battery is charging. If a light is green, the battery is charged. Important: Do not leave the adaptor on after the battery is charged, because it will not charge anymore. Leave the adaptor off for a while and then turn it back on. **(This is a temporary solution until the Docking Station is complete).**
-
-![Plugging charger](images/charge.gif)
-
-* __Segway RMP 50__. To charge the battery, plug the cable to the electric plug on one side and the three hole plug to the Segway. There are two lights next to the plug, the important one is the rightmost one. If the plug on the segway side is connected properly and the battery is charging, the red light should turn on. If the battery is charged, the light turns off during 5 minutes. If the light is red, means that is still charging. If you hear a beep every second, the battery is low and you have to plug it for charging, otherwise at some point it will beep almost continuously and will shut down.
-
-The segway charging cable is also temporary, until the Docking Station is complete.
-
-![Plugging segway charger](images/segway_charger.gif)
-
-* __Control/Power Boards and motors__. There is an emergency button (See picture below) that switches off the power to the motors and control boards. It is a red button in a yellow box. Push the button to interrupt the power supply. To resume the power supply, turn the button until is lifted up a little. **This button does NOT stop the segway!** The segway has a separate power cord that you can pull to stop it during an emergency.
-
-![Emergency button](images/emergency.jpg)
-
-
-**Warning: Unplug the Kokam (the one that says CHARGE) and Segway charging cables if you want to navigate around with the robot!!!** 
-
-
-# Connections overview
-
-* __Battery to power source__. There is one cable that connects the battery to the power source (saying *LOAD*). The cable is divided in two and connected by a plug similar to the main battery charging. ~~This plug is usually connected, so most of time you should not need to touch it.~~ Since we are fixing an issue with the power relay, this cable should be unplugged after Vizzy is shutdown. In case the main battery is totally uncharged, unplug that connector and plug the adaptor directly to the battery during 5 minutes.
-
-![Power cable](images/load.gif)
-
-* __CAN communication board to control boards and power boards__. This communication board has two important lights: One on the connection side, where there are four gray cables connected. This orange light turns on when the pc turns on and indicates that everything booted up properly. The second light is located in the middle of the board, between the board and the hard disk. If that light is blinking and the motors are off, it means that there should be a problem with the communication. In this case run the canLoader (which will be explained in the troubleshooting section).
-
-![Control board](images/control_board.gif)
 
 # Turning PC, Segway, control boards and motors on.
 
-There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch (currently does nothing due to a relay problem), which provides battery power to the pc and power boards of motor control (See picture below). ![Switches](images/2&#32;20160720_164434.jpg) The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard in the robot's front left corner approximately (See picture below) ![Power button](images/power_button.jpg). The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. When switched on the boards should start blinking:
+First, make sure the battery to power source cable (the one that says *LOAD*) is plugged:
+
+![Power cable](images/load.gif)
+
+There are two switches next to the waist of Vizzy. The switches are labelled as “Power” and “Boards”. The “Power” one is the main switch (currently does nothing due to a relay problem), which provides battery power to the pc and power boards of motor control. You should turn on these switches. Notice that after turning on the boards switch you will see the control boards' leds turning on. If that does not happen, then the power source cable (*LOAD*) is probably disconnected:
+
+![Power button](images/power_button.gif)
+
+The PC (vizzy-desktop) must be turned on by pushing power button on the motherboard in the robot's front left corner approximately (See picture below) ![Power button](images/power_button.jpg). The switch closer to the motor (“Boards”) turns on the power and control boards of the motors. When switched on the boards should start blinking:
 
 
  The segway has two buttons, a yellow button with a thunder and a green button. Push first the green button on and then the yellow one. ![Segway off](images/4a&#32;20160720_164718.jpg) ![Segway green on](images/4b&#32;20160720_164739.jpg) ![Segway yellow on](images/4c&#32;20160720_164750.jpg) The sequence is illustrated in the above picture.
@@ -124,9 +104,17 @@ After running all the necessary yarp modules for your demo issue the following c
 
 ```
   simpleClient --robot vizzy --part left_shoulder_arm
+```
+
+Once the application opens write:
+
+```
   set poss (0 0 0 0 0 0 0 0)
   quit
+```
 
+And for the right arm:
+```
   simpleClient --robot vizzy --part right_shoulder_arm
   set poss (0 0 0 0 0 0 0 0)
   quit

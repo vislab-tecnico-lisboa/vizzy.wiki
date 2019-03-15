@@ -15,6 +15,9 @@ With this themo Vizzy can navigate (autonomously or manually) and direct its gaz
     * fixationPointActionBridge
 
 
+![YARP modules](images/base_demo_yarp.gif)
+
+
 * Launch command (on vizzy-desktop after doing ssh or mosh):
 
 ```
