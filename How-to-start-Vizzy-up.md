@@ -122,14 +122,6 @@ And for the right arm:
 
 The above commands move the arms to a rest position for navigation.
 
-## yarpmotorgui
-
-If you need to directly control the torso, head and arm motors you can use the yarpmotorgui. You can execute it in vizzy-desktop (after ssh to vizzy-desktop) or vizzy-laptop with the following command
-
-```
-yarpmotorgui --robot vizzy --context vizzyRobotMotorGui --from vizzy_robot_motor_gui.ini
-```
-
 # Running ROS demos.
 
 The desired procedure is to have just one launcher that starts all the needed nodes for the demo (usually this should be done at vizzy-desktop, to avoid as much as possible sending lots of data through the wireless). As mentioned in the previous section, in addition to the roslaunch demo you need to run: (i) icub-cluster and (ii) yarpmanager applications. 
@@ -186,8 +178,17 @@ sudo shutdown -h now
 ```
 After Vizzy's PC is turned off, turn the segway off (inverse instructions to turn on) and the board switches off. Finally disconnect the battery to power source cable (second image on this page) to make sure Vizzy's battery is not discharging.
 
+# Extras
 
-# Running the ball tracker and grasping demo (YARP demo - currently not working)
+## yarpmotorgui
+
+If you need to directly control the torso, head and arm motors you can use the yarpmotorgui. You can execute it in vizzy-desktop (after ssh to vizzy-desktop) or vizzy-laptop with the following command
+
+```
+yarpmotorgui --robot vizzy --context vizzyRobotMotorGui --from vizzy_robot_motor_gui.ini
+```
+
+## Running the ball tracker and grasping demo (YARP demo - currently not working)
 
 The ball tracking and grasping requires three yarpmanager applications:
 * Vizzy_Startup_with_ROS
