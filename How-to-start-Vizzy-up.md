@@ -220,6 +220,15 @@ rosrun rviz rviz
 ```
 Then select the visualization file (.rviz) set for the ball tracker demo.
 
+## Internet configuration outside of ISR
+The router has a slot for a SIM card, so you if you want to use the internet of the SIM card, please execute in `vizzy-desktop`:
+
+`internet_SIM` or `/home/vizzy-desktop/vizzy-desktop-scripts/connect_to_SIM.sh` (Recall that you have to unlock the SIM card in the router interface, http://10.10.1.80)
+
+To go back to the lab configuration, execute in `vizzy-desktop`:
+
+`internet_ISR` or `/home/vizzy-desktop/vizzy-desktop-scripts/connect_to_ISR.sh` (Recall that you have to plug the ethernet cable to the robot)
+
 # Troubleshooting
 * Low battery/battery does not charge
 * Segway does not turn on
