@@ -258,3 +258,23 @@ To go back to the lab configuration, execute in `vizzy-desktop`:
       `sudo service ntp start`
 
       It might take several trials to succeed. 
+
+
+# Horrible pings with wifi
+
+Disable power save!
+
+      iwconfig 2> /dev/null | grep "Power Management"
+      Power Management:on
+      cd /etc/NetworkManager/conf.d/
+      sudo cp default-wifi-powersave-on.conf wifi-powersave-off.conf
+      sudo vim wifi-powersave-off.conf
+
+and edit the file contents to:
+
+      [connection]
+      wifi.powersave = 2
+
+and then reboot!
+      
+      
