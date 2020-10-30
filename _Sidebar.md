@@ -11,3 +11,4 @@
 5. [Vizzy laptop configuration](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Vizzy's-Laptop-configuration)
 6. [Hardware](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Hardware)
 7. [Videos](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Videos)
+8. [Remote simulation](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Gazebo-remote-simulation)
