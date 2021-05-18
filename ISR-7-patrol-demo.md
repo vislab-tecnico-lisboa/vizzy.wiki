@@ -25,7 +25,8 @@ rosrun vizzy_navigation random_movement.py
 ```
 roslaunch vizzy_navigation docking_action_server.launch
 ```
-3. Terminal 4:
+4. Terminal 4:
 ```
 roslaunch vizzy_behavior_trees behavior_tree.launch tree:=patrol_and_charging loop_rate:=1.0
 ```
+Similar to the ROS base demo, you must locate the robot close to its actual position for the move-base package be able to find a path to the patrol positions and the docking station.
