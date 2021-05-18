@@ -11,12 +11,20 @@
 ![YARP modules](images/base_demo_yarp.gif)
 
 
-On a terminal connected to vizzy-desktop (though *ssh* or *mosh*):
+Open 4 terminals connected to vizzy-desktop (though *ssh* or *mosh* or using *tmux* to be able to detach):
 
-
+1. 
 ```
 roslaunch vizzy_launch vizzy_real.launch
 ```
+2. 
+```
+roslaunch vizzy_navigation vizzy_real.launch
+```
+on a third terminal connected to vizzy-desktop (though *ssh* or *mosh*):
+
+
+
 
 or, if you want to use a map called *my_map* you run this (check the [Creating a map tutorial](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Creating-a-map) to learn how to create maps):
 
