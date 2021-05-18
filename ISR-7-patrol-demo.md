@@ -26,7 +26,7 @@ rosrun vizzy_navigation random_movement.py
 roslaunch vizzy_navigation docking_action_server.launch
 ```
 4. Similar to the [ROS base demo](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Base-demo), you must locate the robot close to its actual position for the move-base package being able to find a path to the patrol positions and the docking station. The docking station must be in the correct pose (The lobby at the 7th floor) and with the W pattern open to be detected using the lasers.
-
+![docking station](images/open-docking-pattern.gif)
 
 5. Terminal 4:
 ```
