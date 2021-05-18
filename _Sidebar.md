@@ -6,6 +6,7 @@
     * [Base demo](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Base-demo)
     * [Creating a map](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Creating-a-map)
     * [Wizard of Oz demo](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Wizard-of-Oz-demo)
+    * [ISR 7th floor patrol](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/isr-7-patrol-demo)
 4. [Vizzy desktop instalation](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Vizzy-desktop-installation)
     * [Notes on Z390](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Notes-on-Z390-installation)
 5. [Vizzy laptop configuration](https://github.com/vislab-tecnico-lisboa/vizzy/wiki/Vizzy's-Laptop-configuration)
